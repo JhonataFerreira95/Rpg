@@ -1,6 +1,6 @@
 # Rpg IFRN
 
-## Dependências 
+### Dependências 
 
 - Unity version 2021.3.45f1
 - C#
