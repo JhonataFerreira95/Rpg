@@ -1,4 +1,6 @@
 \babel@toc {brazilian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {brazilian}{}\relax 
 \contentsline {section}{\numberline {1}INTRODUÇÃO}{4}{section.1}%
 \contentsline {subsection}{\numberline {1.1}Inspiração}{4}{subsection.1.1}%
 \contentsline {subsection}{\numberline {1.2}Problema da Pesquisa}{4}{subsection.1.2}%
