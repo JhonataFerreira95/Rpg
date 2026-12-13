@@ -153,7 +153,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.6094589, y: -1.8065872}
+  m_Offset: {x: -1.2333641, y: -3.0543966}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -164,7 +164,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 4.0880585, y: 5.519409}
+  m_Size: {x: 2.840248, y: 3.9045963}
   m_EdgeRadius: 0
 --- !u!95 &26677316
 Animator:
@@ -4828,7 +4828,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -0.4721471, y: -0.36076736}
+  m_Offset: {x: -0.4721471, y: -2.2691832}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -4839,7 +4839,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 2.554846, y: 6.817848}
+  m_Size: {x: 2.554846, y: 4.7626305}
   m_EdgeRadius: 0
 --- !u!1 &131179707
 GameObject:
