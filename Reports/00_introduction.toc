@@ -23,4 +23,4 @@
 \contentsline {section}{\numberline {4}PRODUTO ESPERADO (MVP)}{11}{section.4}%
 \contentsline {subsection}{\numberline {4.1}Proposta}{11}{subsection.4.1}%
 \contentsline {subsection}{\numberline {4.2}Desafios e Riscos Previstos}{11}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}}{11}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.3}Perspectiva de continuidade}{11}{subsection.4.3}%
