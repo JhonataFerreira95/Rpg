@@ -1700175,6 +1700175,36 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 26, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 172
+      m_TileSpriteIndex: 109
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 26, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 171
+      m_TileSpriteIndex: 108
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 26, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 73
+      m_TileSpriteIndex: 73
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 145, y: 26, z: 0}
     second:
       serializedVersion: 2
@@ -1700410,6 +1700440,36 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 37
       m_TileSpriteIndex: 37
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 27, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 17
+      m_TileSpriteIndex: 17
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 27, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 16
+      m_TileSpriteIndex: 16
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 27, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 15
+      m_TileSpriteIndex: 15
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1700655,6 +1700715,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 28, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 14
+      m_TileSpriteIndex: 14
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 145, y: 28, z: 0}
     second:
       serializedVersion: 2
@@ -1700890,6 +1700960,16 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 49
       m_TileSpriteIndex: 49
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 29, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 3
+      m_TileSpriteIndex: 3
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1701135,6 +1701215,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 30, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 145, y: 30, z: 0}
     second:
       serializedVersion: 2
@@ -1701370,6 +1701460,16 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 9
       m_TileSpriteIndex: 9
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 31, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1701615,6 +1701715,36 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 32, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 198
+      m_TileSpriteIndex: 198
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 32, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 32, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 177
+      m_TileSpriteIndex: 177
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 86, y: 33, z: 0}
     second:
       serializedVersion: 2
@@ -1701730,6 +1701860,96 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 37
       m_TileSpriteIndex: 37
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 112, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 199
+      m_TileSpriteIndex: 199
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 113, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 200
+      m_TileSpriteIndex: 200
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 114, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 201
+      m_TileSpriteIndex: 201
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 202
+      m_TileSpriteIndex: 202
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 178
+      m_TileSpriteIndex: 178
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 179
+      m_TileSpriteIndex: 179
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 118, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 180
+      m_TileSpriteIndex: 180
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 119, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 181
+      m_TileSpriteIndex: 181
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 120, y: 33, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 182
+      m_TileSpriteIndex: 182
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1701855,6 +1702075,96 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 112, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 203
+      m_TileSpriteIndex: 203
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 113, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 204
+      m_TileSpriteIndex: 204
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 114, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 205
+      m_TileSpriteIndex: 205
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 206
+      m_TileSpriteIndex: 206
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 183
+      m_TileSpriteIndex: 183
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 184
+      m_TileSpriteIndex: 184
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 118, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 185
+      m_TileSpriteIndex: 185
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 119, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 186
+      m_TileSpriteIndex: 186
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 120, y: 34, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 187
+      m_TileSpriteIndex: 187
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 86, y: 35, z: 0}
     second:
       serializedVersion: 2
@@ -1701975,6 +1702285,76 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: 112, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 207
+      m_TileSpriteIndex: 207
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 113, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 208
+      m_TileSpriteIndex: 208
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 188
+      m_TileSpriteIndex: 188
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 189
+      m_TileSpriteIndex: 189
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 190
+      m_TileSpriteIndex: 190
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 119, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 191
+      m_TileSpriteIndex: 191
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 120, y: 35, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 192
+      m_TileSpriteIndex: 192
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: 86, y: 36, z: 0}
     second:
       serializedVersion: 2
@@ -1702090,6 +1702470,76 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 55
       m_TileSpriteIndex: 55
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 113, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 209
+      m_TileSpriteIndex: 209
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 114, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 210
+      m_TileSpriteIndex: 210
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 115, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 193
+      m_TileSpriteIndex: 193
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 116, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 194
+      m_TileSpriteIndex: 194
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 117, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 195
+      m_TileSpriteIndex: 195
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 118, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 196
+      m_TileSpriteIndex: 196
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 119, y: 36, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 197
+      m_TileSpriteIndex: 197
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -1706657,14 +1707107,14 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 86612e08c91161c4484599b45b2fcb51, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 39ad038fbb3e1154cbbc57b60b8520d3, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e6a3611c6db432840a3349e11987634d, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 2911ce889715b3541adf9ee2e34c9fff, type: 2}
   - m_RefCount: 36
     m_Data: {fileID: 11400000, guid: 04d676dc79662e940a38f1e5678e3179, type: 2}
   - m_RefCount: 46
@@ -1706685,14 +1707135,14 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 4adf7ece2901328469d438a1efc1c9cf, type: 2}
   - m_RefCount: 35
     m_Data: {fileID: 11400000, guid: 23ca9786f95c1b64db7b67b3a17e5707, type: 2}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 68963266073c2544dbb6bb599ec241ff, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e827a5bb905057b45a23681e454173ae, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a2aca006787ccaa4bbbfc761a47ca010, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e1eba75c8b3647c488f00a7f6b4efd89, type: 2}
   - m_RefCount: 75
     m_Data: {fileID: 11400000, guid: 729841a40b66b2544835e16be5e69db9, type: 2}
   - m_RefCount: 41
@@ -1706803,8 +1707253,8 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 755085d9c3e0b834d939a9f12ef84d7e, type: 2}
   - m_RefCount: 30
     m_Data: {fileID: 11400000, guid: 5cf0c880a2812dc449bedff068e19dee, type: 2}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 6bdf2a1195d133740b6fea1e70bea7b5, type: 2}
   - m_RefCount: 28
     m_Data: {fileID: 11400000, guid: ddbdd2118c688de4eb974f22ac92b02c, type: 2}
   - m_RefCount: 28
@@ -1706999,10 +1707449,10 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: d7e2d8d80b3b8e146923418c17f1a6dc, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 0d9a24bb63b5de8419f82a1c66e0fafb, type: 2}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 36dd4aa3f9ce91d4289ce3e81b03cdbf, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b7a9d401389a2a1489c3e5d342a81570, type: 2}
   - m_RefCount: 103
     m_Data: {fileID: 11400000, guid: fa9d4470fa14f7c4aac730e79ea8833d, type: 2}
   - m_RefCount: 89
@@ -1707011,15 +1707461,83 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: fe6b1f8cf03cb7140bc6cef5a66e4759, type: 2}
   - m_RefCount: 45
     m_Data: {fileID: 11400000, guid: 2fd6d01e7c5bc224895d64b76e8d3861, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 2121490ded5957644b991a115a52493a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 16bb03c2355cfba4690f11b826b08975, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 3afac7dcf00ea794385d01e972288566, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: cacf9b316da722548833035f157edf5b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 03649ec6c63bd8a43b8f919d4b74b440, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: c8e2fc5475952124895f7e4234bbd06a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8b8e8d2debc88904e86ce1f9a1e7ff30, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d2b30e8531f78a54ba0845741bb62688, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d6dc9f82714c6e141a9fca8b0c4f3040, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: dd181aee193d88c47bc6b38291d0b5fa, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 27413bf21da079b449e0cdcfd88b1a9b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: c7decaee7b684f544ae82a013f472453, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 0ac44a17614f8d947bba570a31d0c7d9, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d0a71aa60593d574f9778deb4d8af49e, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 67c78e9e1e4e1ac4782b301c6091bff2, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 63b14839b2470d245a663422fb8f4eaf, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4d5dde0727c39c44ca0d73adfd14ea1a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b42147740cd43fb478d5286f1ed8478c, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 66577fadbec33c14b93bda807c504055, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 3c211eabb765f3640bbd99cf57481b75, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b91e6ae1fa69b764d82456329a4578a6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4e0c46b510841304895901b91de18a28, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 252fbc5687d980f40a57d16b671228c3, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 01fc7117a50973b49b3c507a022c2b91, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4fb78e4c101c6224e86eb7f515c7f831, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f20f80e00ddfb58458c238d39ac3c597, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: bb16c6b6ff0a7b84ab83e2b5a59580f6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a4adcbb92b1a44448b3798222e8d5a1a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 1c5b1b4a86878d94caefc3373c27a916, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 7b6adc5a336d6a242952f6d0fb418b8b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: ba1d2a88035dbf34e9b6bf93dc716b90, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d9ab252ba0756be4c8f8a130e6fc147d, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 0db2662851c6838458ed440ffdf195f1, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 72fbe2996e7ce8b4388d369bb4badf62, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 1847143861, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -335891473, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1090070784, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1515030884, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   - m_RefCount: 36
     m_Data: {fileID: 1093754127, guid: 4640c341023de93419d960f497e6d322, type: 3}
   - m_RefCount: 46
@@ -1707040,14 +1707558,14 @@ Tilemap:
     m_Data: {fileID: 814378906, guid: 18a4be023e224b14397912597db8af84, type: 3}
   - m_RefCount: 35
     m_Data: {fileID: 481319829, guid: 18a4be023e224b14397912597db8af84, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 1459110925, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 408523348, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1978843134, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 2016160359, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   - m_RefCount: 75
     m_Data: {fileID: -932067827, guid: 18a4be023e224b14397912597db8af84, type: 3}
   - m_RefCount: 41
@@ -1707158,8 +1707676,8 @@ Tilemap:
     m_Data: {fileID: -567495394, guid: 4640c341023de93419d960f497e6d322, type: 3}
   - m_RefCount: 30
     m_Data: {fileID: -1796633552, guid: 4640c341023de93419d960f497e6d322, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 550007719, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   - m_RefCount: 28
     m_Data: {fileID: 1923965578, guid: 4640c341023de93419d960f497e6d322, type: 3}
   - m_RefCount: 28
@@ -1707228,10 +1707746,10 @@ Tilemap:
     m_Data: {fileID: -1221941233, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   - m_RefCount: 103
     m_Data: {fileID: 1366877692, guid: 18a4be023e224b14397912597db8af84, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: -529303683, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1455739672, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 1491795452, guid: 18a4be023e224b14397912597db8af84, type: 3}
   - m_RefCount: 1
@@ -1707366,8 +1707884,76 @@ Tilemap:
     m_Data: {fileID: -838189444, guid: 18a4be023e224b14397912597db8af84, type: 3}
   - m_RefCount: 45
     m_Data: {fileID: 1712253708, guid: 18a4be023e224b14397912597db8af84, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -39556400, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1488779251, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 740704873, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 835386489, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -726876729, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1743566771, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1691478987, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1267773628, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 45092865, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1550364638, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -2012503658, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1573102447, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -479728921, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 180997812, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1913671278, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1278640127, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1187412461, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1903009814, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 810000297, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1710443518, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1361562313, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 46024992, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 701069656, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -469628266, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -462627335, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 808501435, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1011712142, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1399272802, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 173268815, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1900524999, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1237711601, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -793566989, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1753504411, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 501361005, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 14886
+  - m_RefCount: 14931
     m_Data:
       e00: 1
       e01: 0
@@ -1707386,7 +1707972,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 14886
+  - m_RefCount: 14931
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -1708416,7 +1709002,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1811766308
 Transform:
   m_ObjectHideFlags: 0
@@ -2383528,7 +2384114,6643 @@ CompositeCollider2D:
   m_GeometryType: 0
   m_GenerationType: 0
   m_EdgeRadius: 0
-  m_ColliderPaths: []
+  m_ColliderPaths:
+  - m_Collider: {fileID: 1811766311}
+    m_ColliderPaths:
+    - - X: 1750000000
+        Y: -130000000
+      - X: 1760000000
+        Y: -130000000
+      - X: 1760000000
+        Y: 440000000
+      - X: 1570000000
+        Y: 440000000
+      - X: 1570000000
+        Y: -130000000
+      - X: 1730000000
+        Y: -130000000
+      - X: 1730000000
+        Y: -170000000
+      - X: 1750000000
+        Y: -170000000
+    - - X: 326249984
+        Y: -168124992
+      - X: 326249984
+        Y: -160000000
+      - X: 328124992
+        Y: -151875008
+      - X: 328124992
+        Y: -150000000
+      - X: 334375008
+        Y: -150000000
+      - X: 339375008
+        Y: -148124992
+      - X: 340000000
+        Y: -146875008
+      - X: 340000000
+        Y: -140000000
+      - X: 339375008
+        Y: -140000000
+      - X: 339375008
+        Y: -136250000
+      - X: 337500000
+        Y: -131875000
+      - X: 336249984
+        Y: -130000000
+      - X: 335624992
+        Y: -130000000
+      - X: 335624992
+        Y: -127500000
+      - X: 331875008
+        Y: -120000000
+      - X: 330000000
+        Y: -120000000
+      - X: 330000000
+        Y: -116875000
+      - X: 323750016
+        Y: -110625000
+      - X: 316875008
+        Y: -110625000
+      - X: 314375008
+        Y: -113125000
+      - X: 314375008
+        Y: -120000000
+      - X: 312500000
+        Y: -128125000
+      - X: 312500000
+        Y: -140000000
+      - X: 314375008
+        Y: -140000000
+      - X: 314375008
+        Y: -168750000
+      - X: 315624992
+        Y: -170000000
+      - X: 324375008
+        Y: -170000000
+    - - X: 1725624960
+        Y: -378124992
+      - X: 1725624960
+        Y: -361875008
+      - X: 1723124992
+        Y: -360000000
+      - X: 1721874944
+        Y: -360000000
+      - X: 1721874944
+        Y: -357500000
+      - X: 1720625024
+        Y: -356249984
+      - X: 1720000000
+        Y: -356249984
+      - X: 1720000000
+        Y: -353124992
+      - X: 1718749952
+        Y: -350624992
+      - X: 1712499968
+        Y: -350624992
+      - X: 1710000000
+        Y: -353124992
+      - X: 1710000000
+        Y: -356249984
+      - X: 1708125056
+        Y: -356875008
+      - X: 1708125056
+        Y: -360000000
+      - X: 1707500032
+        Y: -360000000
+      - X: 1704375040
+        Y: -362500000
+      - X: 1704375040
+        Y: -378124992
+      - X: 1705624960
+        Y: -379375008
+      - X: 1724375040
+        Y: -379375008
+    - - X: 1685624960
+        Y: -428124992
+      - X: 1685624960
+        Y: -411875008
+      - X: 1683124992
+        Y: -410000000
+      - X: 1681874944
+        Y: -410000000
+      - X: 1681874944
+        Y: -407500000
+      - X: 1680625024
+        Y: -406249984
+      - X: 1680000000
+        Y: -406249984
+      - X: 1680000000
+        Y: -403124992
+      - X: 1678749952
+        Y: -400624992
+      - X: 1672499968
+        Y: -400624992
+      - X: 1670000000
+        Y: -403124992
+      - X: 1670000000
+        Y: -406249984
+      - X: 1668125056
+        Y: -406875008
+      - X: 1668125056
+        Y: -410000000
+      - X: 1667500032
+        Y: -410000000
+      - X: 1664375040
+        Y: -412500000
+      - X: 1664375040
+        Y: -428124992
+      - X: 1665624960
+        Y: -429375008
+      - X: 1684375040
+        Y: -429375008
+    - - X: 1725624960
+        Y: -428124992
+      - X: 1725624960
+        Y: -411875008
+      - X: 1723124992
+        Y: -410000000
+      - X: 1721874944
+        Y: -410000000
+      - X: 1721874944
+        Y: -407500000
+      - X: 1720625024
+        Y: -406249984
+      - X: 1720000000
+        Y: -406249984
+      - X: 1720000000
+        Y: -403124992
+      - X: 1718749952
+        Y: -400624992
+      - X: 1712499968
+        Y: -400624992
+      - X: 1710000000
+        Y: -403124992
+      - X: 1710000000
+        Y: -406249984
+      - X: 1708125056
+        Y: -406875008
+      - X: 1708125056
+        Y: -410000000
+      - X: 1707500032
+        Y: -410000000
+      - X: 1704375040
+        Y: -412500000
+      - X: 1704375040
+        Y: -428124992
+      - X: 1705624960
+        Y: -429375008
+      - X: 1724375040
+        Y: -429375008
+    - - X: 1725624960
+        Y: -478124992
+      - X: 1725624960
+        Y: -461875008
+      - X: 1723124992
+        Y: -460000000
+      - X: 1721874944
+        Y: -460000000
+      - X: 1721874944
+        Y: -457500000
+      - X: 1720625024
+        Y: -456249984
+      - X: 1720000000
+        Y: -456249984
+      - X: 1720000000
+        Y: -453124992
+      - X: 1718749952
+        Y: -450624992
+      - X: 1712499968
+        Y: -450624992
+      - X: 1710000000
+        Y: -453124992
+      - X: 1710000000
+        Y: -456249984
+      - X: 1708125056
+        Y: -456875008
+      - X: 1708125056
+        Y: -460000000
+      - X: 1707500032
+        Y: -460000000
+      - X: 1704375040
+        Y: -462500000
+      - X: 1704375040
+        Y: -478124992
+      - X: 1705624960
+        Y: -479375008
+      - X: 1724375040
+        Y: -479375008
+    - - X: 45625000
+        Y: -508124992
+      - X: 45625000
+        Y: -480000000
+      - X: 47500000
+        Y: -480000000
+      - X: 47500000
+        Y: -468750016
+      - X: 46875000
+        Y: -467500000
+      - X: 45625000
+        Y: -460000000
+      - X: 45625000
+        Y: -453124992
+      - X: 43125000
+        Y: -450624992
+      - X: 36250000
+        Y: -450624992
+      - X: 30000000
+        Y: -456875008
+      - X: 30000000
+        Y: -460000000
+      - X: 28125000
+        Y: -460624992
+      - X: 24375000
+        Y: -468124992
+      - X: 24375000
+        Y: -470000000
+      - X: 23125000
+        Y: -470000000
+      - X: 20625000
+        Y: -474375008
+      - X: 20625000
+        Y: -480000000
+      - X: 20000000
+        Y: -480000000
+      - X: 20000000
+        Y: -485624992
+      - X: 21250000
+        Y: -487500000
+      - X: 26250000
+        Y: -490000000
+      - X: 31875000
+        Y: -490000000
+      - X: 31875000
+        Y: -499375008
+      - X: 33125000
+        Y: -500000000
+      - X: 33750000
+        Y: -500000000
+      - X: 33750000
+        Y: -508750016
+      - X: 35000000
+        Y: -510000000
+      - X: 43750000
+        Y: -510000000
+    - - X: 1056249984
+        Y: -518124992
+      - X: 1056249984
+        Y: -500000000
+      - X: 1060000000
+        Y: -500000000
+      - X: 1060000000
+        Y: -498750016
+      - X: 1063124992
+        Y: -498750016
+      - X: 1069374976
+        Y: -492500000
+      - X: 1069374976
+        Y: -490000000
+      - X: 1070000000
+        Y: -489375008
+      - X: 1070000000
+        Y: -474375008
+      - X: 1064374976
+        Y: -470000000
+      - X: 1060000000
+        Y: -470000000
+      - X: 1060000000
+        Y: -467500000
+      - X: 1056249984
+        Y: -463124992
+      - X: 1053750016
+        Y: -460624992
+      - X: 1046875008
+        Y: -460624992
+      - X: 1044374976
+        Y: -463124992
+      - X: 1044374976
+        Y: -470000000
+      - X: 1042499968
+        Y: -476249984
+      - X: 1042499968
+        Y: -480000000
+      - X: 1041249984
+        Y: -480000000
+      - X: 1040625024
+        Y: -480624992
+      - X: 1040625024
+        Y: -494375008
+      - X: 1043750016
+        Y: -500000000
+      - X: 1044374976
+        Y: -500000000
+      - X: 1044374976
+        Y: -518750016
+      - X: 1045625024
+        Y: -520000000
+      - X: 1054374976
+        Y: -520000000
+    - - X: -4579999744
+        Y: -1847500032
+      - X: -4579999744
+        Y: -1846875008
+      - X: -4578749952
+        Y: -1849374976
+      - X: -1280625024
+        Y: -1849374976
+      - X: -1280000000
+        Y: -1847500032
+      - X: -1280000000
+        Y: -1499374976
+      - X: 89375000
+        Y: -1499374976
+      - X: 90000000
+        Y: -1497500032
+      - X: 90000000
+        Y: -1495000064
+      - X: 95000000
+        Y: -1500000000
+      - X: 127500000
+        Y: -1500000000
+      - X: 129375000
+        Y: -1499374976
+      - X: 130000000
+        Y: -1496875008
+      - X: 130000000
+        Y: -1480000000
+      - X: 125625000
+        Y: -1480000000
+      - X: 125625000
+        Y: -1420000000
+      - X: 240000000
+        Y: -1420000000
+      - X: 240000000
+        Y: -1499374976
+      - X: 242500000
+        Y: -1500000000
+      - X: 258750000
+        Y: -1500000000
+      - X: 260000000
+        Y: -1499374976
+      - X: 340000000
+        Y: -1499374976
+      - X: 341249984
+        Y: -1500000000
+      - X: 359375008
+        Y: -1500000000
+      - X: 360000000
+        Y: -1499374976
+      - X: 378124992
+        Y: -1499374976
+      - X: 380000000
+        Y: -1496875008
+      - X: 380000000
+        Y: -1495624960
+      - X: 381875008
+        Y: -1495000064
+      - X: 385624992
+        Y: -1490625024
+      - X: 385624992
+        Y: -1490000000
+      - X: 386875008
+        Y: -1490000000
+      - X: 389375008
+        Y: -1487500032
+      - X: 389375008
+        Y: -1456875008
+      - X: 388750016
+        Y: -1455624960
+      - X: 387500000
+        Y: -1450000000
+      - X: 387500000
+        Y: -1430000000
+      - X: 389375008
+        Y: -1423750016
+      - X: 389375008
+        Y: -1420000000
+      - X: 390000000
+        Y: -1420000000
+      - X: 390000000
+        Y: -1290000000
+      - X: 90000000
+        Y: -1290000000
+      - X: 90000000
+        Y: -1420000000
+      - X: 94375000
+        Y: -1420000000
+      - X: 94375000
+        Y: -1480000000
+      - X: 90000000
+        Y: -1480000000
+      - X: 90000000
+        Y: -1474375040
+      - X: 85625000
+        Y: -1470000000
+      - X: 85625000
+        Y: -1466249984
+      - X: 81875000
+        Y: -1460000000
+      - X: 85625000
+        Y: -1460000000
+      - X: 85625000
+        Y: -1456249984
+      - X: 81875000
+        Y: -1450000000
+      - X: 81875000
+        Y: -1448749952
+      - X: 80625000
+        Y: -1447500032
+      - X: 80000000
+        Y: -1447500032
+      - X: 80000000
+        Y: -1446875008
+      - X: 77500000
+        Y: -1445624960
+      - X: 70000000
+        Y: -1445624960
+      - X: 70000000
+        Y: -1450000000
+      - X: 69375000
+        Y: -1450000000
+      - X: 69375000
+        Y: -1445624960
+      - X: 60625000
+        Y: -1445624960
+      - X: 60000000
+        Y: -1446249984
+      - X: 60000000
+        Y: -1447500032
+      - X: 50000000
+        Y: -1447500032
+      - X: 50000000
+        Y: -1446875008
+      - X: 47500000
+        Y: -1445624960
+      - X: 40000000
+        Y: -1445624960
+      - X: 40000000
+        Y: -1450000000
+      - X: 39375000
+        Y: -1450000000
+      - X: 39375000
+        Y: -1445624960
+      - X: 30625000
+        Y: -1445624960
+      - X: 30000000
+        Y: -1446249984
+      - X: 30000000
+        Y: -1446875008
+      - X: 27500000
+        Y: -1445624960
+      - X: 20000000
+        Y: -1445624960
+      - X: 20000000
+        Y: -1450000000
+      - X: 19375000
+        Y: -1450000000
+      - X: 19375000
+        Y: -1445624960
+      - X: 10625000
+        Y: -1445624960
+      - X: 10000000
+        Y: -1446249984
+      - X: 10000000
+        Y: -1447500032
+      - X: 0
+        Y: -1447500032
+      - X: 0
+        Y: -1446875008
+      - X: -2500000
+        Y: -1445624960
+      - X: -10000000
+        Y: -1445624960
+      - X: -10000000
+        Y: -1450000000
+      - X: -10625000
+        Y: -1450000000
+      - X: -10625000
+        Y: -1445624960
+      - X: -19375000
+        Y: -1445624960
+      - X: -20000000
+        Y: -1446249984
+      - X: -20000000
+        Y: -1446875008
+      - X: -22500000
+        Y: -1445624960
+      - X: -30000000
+        Y: -1445624960
+      - X: -30000000
+        Y: -1450000000
+      - X: -30625000
+        Y: -1450000000
+      - X: -30625000
+        Y: -1445624960
+      - X: -39375000
+        Y: -1445624960
+      - X: -40000000
+        Y: -1446249984
+      - X: -40000000
+        Y: -1447500032
+      - X: -50000000
+        Y: -1447500032
+      - X: -50000000
+        Y: -1446875008
+      - X: -52500000
+        Y: -1445624960
+      - X: -60000000
+        Y: -1445624960
+      - X: -60000000
+        Y: -1450000000
+      - X: -60625000
+        Y: -1450000000
+      - X: -60625000
+        Y: -1445624960
+      - X: -69375000
+        Y: -1445624960
+      - X: -70000000
+        Y: -1446249984
+      - X: -70000000
+        Y: -1446875008
+      - X: -72500000
+        Y: -1445624960
+      - X: -80000000
+        Y: -1445624960
+      - X: -80000000
+        Y: -1450000000
+      - X: -80625000
+        Y: -1450000000
+      - X: -80625000
+        Y: -1445624960
+      - X: -89375000
+        Y: -1445624960
+      - X: -90000000
+        Y: -1446249984
+      - X: -90000000
+        Y: -1447500032
+      - X: -100000000
+        Y: -1447500032
+      - X: -100000000
+        Y: -1446875008
+      - X: -102500000
+        Y: -1445624960
+      - X: -110000000
+        Y: -1445624960
+      - X: -110000000
+        Y: -1450000000
+      - X: -110625000
+        Y: -1450000000
+      - X: -110625000
+        Y: -1445624960
+      - X: -119375000
+        Y: -1445624960
+      - X: -120000000
+        Y: -1446249984
+      - X: -120000000
+        Y: -1446875008
+      - X: -122500000
+        Y: -1445624960
+      - X: -130000000
+        Y: -1445624960
+      - X: -130000000
+        Y: -1450000000
+      - X: -130625000
+        Y: -1450000000
+      - X: -130625000
+        Y: -1445624960
+      - X: -139375008
+        Y: -1445624960
+      - X: -140000000
+        Y: -1446249984
+      - X: -140000000
+        Y: -1447500032
+      - X: -150000000
+        Y: -1447500032
+      - X: -150000000
+        Y: -1446875008
+      - X: -152500000
+        Y: -1445624960
+      - X: -160000000
+        Y: -1445624960
+      - X: -160000000
+        Y: -1450000000
+      - X: -160624992
+        Y: -1450000000
+      - X: -160624992
+        Y: -1445624960
+      - X: -169375008
+        Y: -1445624960
+      - X: -170000000
+        Y: -1446249984
+      - X: -170000000
+        Y: -1446875008
+      - X: -172500000
+        Y: -1445624960
+      - X: -180000000
+        Y: -1445624960
+      - X: -180000000
+        Y: -1450000000
+      - X: -180624992
+        Y: -1450000000
+      - X: -180624992
+        Y: -1445624960
+      - X: -189375008
+        Y: -1445624960
+      - X: -190000000
+        Y: -1446249984
+      - X: -190000000
+        Y: -1447500032
+      - X: -200000000
+        Y: -1447500032
+      - X: -200000000
+        Y: -1446875008
+      - X: -202500000
+        Y: -1445624960
+      - X: -210000000
+        Y: -1445624960
+      - X: -210000000
+        Y: -1450000000
+      - X: -210624992
+        Y: -1450000000
+      - X: -210624992
+        Y: -1445624960
+      - X: -219375008
+        Y: -1445624960
+      - X: -220000000
+        Y: -1446249984
+      - X: -220000000
+        Y: -1446875008
+      - X: -222500000
+        Y: -1445624960
+      - X: -230000000
+        Y: -1445624960
+      - X: -230000000
+        Y: -1450000000
+      - X: -230624992
+        Y: -1450000000
+      - X: -230624992
+        Y: -1445624960
+      - X: -239375008
+        Y: -1445624960
+      - X: -240000000
+        Y: -1446249984
+      - X: -240000000
+        Y: -1447500032
+      - X: -250000000
+        Y: -1447500032
+      - X: -250000000
+        Y: -1446875008
+      - X: -252500000
+        Y: -1445624960
+      - X: -260000000
+        Y: -1445624960
+      - X: -260000000
+        Y: -1450000000
+      - X: -260624992
+        Y: -1450000000
+      - X: -260624992
+        Y: -1445624960
+      - X: -269375008
+        Y: -1445624960
+      - X: -270000000
+        Y: -1446249984
+      - X: -270000000
+        Y: -1446875008
+      - X: -272500000
+        Y: -1445624960
+      - X: -280000000
+        Y: -1445624960
+      - X: -280000000
+        Y: -1450000000
+      - X: -280624992
+        Y: -1450000000
+      - X: -280624992
+        Y: -1445624960
+      - X: -289375008
+        Y: -1445624960
+      - X: -290000000
+        Y: -1446249984
+      - X: -290000000
+        Y: -1447500032
+      - X: -300000000
+        Y: -1447500032
+      - X: -300000000
+        Y: -1446875008
+      - X: -302500000
+        Y: -1445624960
+      - X: -310000000
+        Y: -1445624960
+      - X: -310000000
+        Y: -1446875008
+      - X: -312500000
+        Y: -1445624960
+      - X: -320000000
+        Y: -1445624960
+      - X: -320000000
+        Y: -1450000000
+      - X: -320624992
+        Y: -1450000000
+      - X: -320624992
+        Y: -1445624960
+      - X: -329375008
+        Y: -1445624960
+      - X: -330000000
+        Y: -1446249984
+      - X: -330000000
+        Y: -1447500032
+      - X: -340000000
+        Y: -1447500032
+      - X: -340000000
+        Y: -1446875008
+      - X: -342500000
+        Y: -1445624960
+      - X: -350000000
+        Y: -1445624960
+      - X: -350000000
+        Y: -1450000000
+      - X: -350624992
+        Y: -1450000000
+      - X: -350624992
+        Y: -1445624960
+      - X: -359375008
+        Y: -1445624960
+      - X: -360000000
+        Y: -1446249984
+      - X: -360000000
+        Y: -1446875008
+      - X: -362500000
+        Y: -1445624960
+      - X: -370000000
+        Y: -1445624960
+      - X: -370000000
+        Y: -1450000000
+      - X: -370624992
+        Y: -1450000000
+      - X: -370624992
+        Y: -1445624960
+      - X: -379375008
+        Y: -1445624960
+      - X: -380000000
+        Y: -1446249984
+      - X: -380000000
+        Y: -1446875008
+      - X: -382500000
+        Y: -1445624960
+      - X: -390000000
+        Y: -1445624960
+      - X: -390000000
+        Y: -1450000000
+      - X: -390624992
+        Y: -1450000000
+      - X: -390624992
+        Y: -1445624960
+      - X: -399375008
+        Y: -1445624960
+      - X: -400000000
+        Y: -1446249984
+      - X: -400000000
+        Y: -1447500032
+      - X: -410000000
+        Y: -1447500032
+      - X: -410000000
+        Y: -1446875008
+      - X: -412500000
+        Y: -1445624960
+      - X: -420000000
+        Y: -1445624960
+      - X: -420000000
+        Y: -1450000000
+      - X: -420624992
+        Y: -1450000000
+      - X: -420624992
+        Y: -1445624960
+      - X: -429375008
+        Y: -1445624960
+      - X: -430000000
+        Y: -1446249984
+      - X: -430000000
+        Y: -1446875008
+      - X: -432500000
+        Y: -1445624960
+      - X: -440000000
+        Y: -1445624960
+      - X: -440000000
+        Y: -1450000000
+      - X: -440624992
+        Y: -1450000000
+      - X: -440624992
+        Y: -1445624960
+      - X: -449375008
+        Y: -1445624960
+      - X: -450000000
+        Y: -1446249984
+      - X: -450000000
+        Y: -1447500032
+      - X: -460000000
+        Y: -1447500032
+      - X: -460000000
+        Y: -1446875008
+      - X: -462500000
+        Y: -1445624960
+      - X: -470000000
+        Y: -1445624960
+      - X: -470000000
+        Y: -1450000000
+      - X: -470624992
+        Y: -1450000000
+      - X: -470624992
+        Y: -1445624960
+      - X: -479375008
+        Y: -1445624960
+      - X: -480000000
+        Y: -1446249984
+      - X: -480000000
+        Y: -1446875008
+      - X: -482500000
+        Y: -1445624960
+      - X: -490000000
+        Y: -1445624960
+      - X: -490000000
+        Y: -1450000000
+      - X: -490624992
+        Y: -1450000000
+      - X: -490624992
+        Y: -1445624960
+      - X: -499375008
+        Y: -1445624960
+      - X: -500000000
+        Y: -1446249984
+      - X: -500000000
+        Y: -1447500032
+      - X: -510000000
+        Y: -1447500032
+      - X: -510000000
+        Y: -1446875008
+      - X: -512500000
+        Y: -1445624960
+      - X: -520000000
+        Y: -1445624960
+      - X: -520000000
+        Y: -1450000000
+      - X: -520624992
+        Y: -1450000000
+      - X: -520624992
+        Y: -1445624960
+      - X: -529375008
+        Y: -1445624960
+      - X: -530000000
+        Y: -1446249984
+      - X: -530000000
+        Y: -1446875008
+      - X: -532500000
+        Y: -1445624960
+      - X: -540000000
+        Y: -1445624960
+      - X: -540000000
+        Y: -1450000000
+      - X: -540625024
+        Y: -1450000000
+      - X: -540625024
+        Y: -1445624960
+      - X: -549374976
+        Y: -1445624960
+      - X: -550000000
+        Y: -1446249984
+      - X: -550000000
+        Y: -1447500032
+      - X: -560000000
+        Y: -1447500032
+      - X: -560000000
+        Y: -1446875008
+      - X: -562499968
+        Y: -1445624960
+      - X: -570000000
+        Y: -1445624960
+      - X: -570000000
+        Y: -1450000000
+      - X: -570625024
+        Y: -1450000000
+      - X: -570625024
+        Y: -1445624960
+      - X: -579374976
+        Y: -1445624960
+      - X: -580000000
+        Y: -1446249984
+      - X: -580000000
+        Y: -1446875008
+      - X: -582499968
+        Y: -1445624960
+      - X: -590000000
+        Y: -1445624960
+      - X: -590000000
+        Y: -1450000000
+      - X: -590625024
+        Y: -1450000000
+      - X: -590625024
+        Y: -1445624960
+      - X: -599374976
+        Y: -1445624960
+      - X: -600000000
+        Y: -1446249984
+      - X: -600000000
+        Y: -1447500032
+      - X: -610000000
+        Y: -1447500032
+      - X: -610000000
+        Y: -1446875008
+      - X: -612499968
+        Y: -1445624960
+      - X: -620000000
+        Y: -1445624960
+      - X: -620000000
+        Y: -1450000000
+      - X: -620625024
+        Y: -1450000000
+      - X: -620625024
+        Y: -1445624960
+      - X: -629374976
+        Y: -1445624960
+      - X: -630000000
+        Y: -1446249984
+      - X: -630000000
+        Y: -1446875008
+      - X: -632499968
+        Y: -1445624960
+      - X: -640000000
+        Y: -1445624960
+      - X: -640000000
+        Y: -1450000000
+      - X: -640625024
+        Y: -1450000000
+      - X: -640625024
+        Y: -1445624960
+      - X: -649374976
+        Y: -1445624960
+      - X: -650000000
+        Y: -1446249984
+      - X: -650000000
+        Y: -1447500032
+      - X: -660000000
+        Y: -1447500032
+      - X: -660000000
+        Y: -1446875008
+      - X: -662499968
+        Y: -1445624960
+      - X: -670000000
+        Y: -1445624960
+      - X: -670000000
+        Y: -1450000000
+      - X: -670625024
+        Y: -1450000000
+      - X: -670625024
+        Y: -1445624960
+      - X: -679374976
+        Y: -1445624960
+      - X: -680000000
+        Y: -1446249984
+      - X: -680000000
+        Y: -1446875008
+      - X: -682499968
+        Y: -1445624960
+      - X: -690000000
+        Y: -1445624960
+      - X: -690000000
+        Y: -1450000000
+      - X: -690625024
+        Y: -1450000000
+      - X: -690625024
+        Y: -1445624960
+      - X: -699374976
+        Y: -1445624960
+      - X: -700000000
+        Y: -1446249984
+      - X: -700000000
+        Y: -1447500032
+      - X: -710000000
+        Y: -1447500032
+      - X: -710000000
+        Y: -1446875008
+      - X: -712499968
+        Y: -1445624960
+      - X: -720000000
+        Y: -1445624960
+      - X: -720000000
+        Y: -1450000000
+      - X: -720625024
+        Y: -1450000000
+      - X: -720625024
+        Y: -1445624960
+      - X: -729374976
+        Y: -1445624960
+      - X: -730000000
+        Y: -1446249984
+      - X: -730000000
+        Y: -1446875008
+      - X: -732499968
+        Y: -1445624960
+      - X: -740000000
+        Y: -1445624960
+      - X: -740000000
+        Y: -1450000000
+      - X: -740625024
+        Y: -1450000000
+      - X: -740625024
+        Y: -1445624960
+      - X: -749374976
+        Y: -1445624960
+      - X: -750000000
+        Y: -1446249984
+      - X: -750000000
+        Y: -1447500032
+      - X: -760000000
+        Y: -1447500032
+      - X: -760000000
+        Y: -1446875008
+      - X: -762499968
+        Y: -1445624960
+      - X: -770000000
+        Y: -1445624960
+      - X: -770000000
+        Y: -1450000000
+      - X: -770625024
+        Y: -1450000000
+      - X: -770625024
+        Y: -1445624960
+      - X: -779374976
+        Y: -1445624960
+      - X: -780000000
+        Y: -1446249984
+      - X: -780000000
+        Y: -1446875008
+      - X: -782499968
+        Y: -1445624960
+      - X: -790000000
+        Y: -1445624960
+      - X: -790000000
+        Y: -1450000000
+      - X: -790625024
+        Y: -1450000000
+      - X: -790625024
+        Y: -1445624960
+      - X: -799374976
+        Y: -1445624960
+      - X: -800000000
+        Y: -1446249984
+      - X: -800000000
+        Y: -1447500032
+      - X: -810000000
+        Y: -1447500032
+      - X: -810000000
+        Y: -1446875008
+      - X: -812499968
+        Y: -1445624960
+      - X: -820000000
+        Y: -1445624960
+      - X: -820000000
+        Y: -1450000000
+      - X: -820625024
+        Y: -1450000000
+      - X: -820625024
+        Y: -1445624960
+      - X: -829374976
+        Y: -1445624960
+      - X: -830000000
+        Y: -1446249984
+      - X: -830000000
+        Y: -1446875008
+      - X: -832499968
+        Y: -1445624960
+      - X: -840000000
+        Y: -1445624960
+      - X: -840000000
+        Y: -1450000000
+      - X: -840625024
+        Y: -1450000000
+      - X: -840625024
+        Y: -1445624960
+      - X: -849374976
+        Y: -1445624960
+      - X: -850000000
+        Y: -1446249984
+      - X: -850000000
+        Y: -1447500032
+      - X: -860000000
+        Y: -1447500032
+      - X: -860000000
+        Y: -1446875008
+      - X: -862499968
+        Y: -1445624960
+      - X: -870000000
+        Y: -1445624960
+      - X: -870000000
+        Y: -1450000000
+      - X: -870625024
+        Y: -1450000000
+      - X: -870625024
+        Y: -1445624960
+      - X: -879374976
+        Y: -1445624960
+      - X: -880000000
+        Y: -1446249984
+      - X: -880000000
+        Y: -1446875008
+      - X: -882499968
+        Y: -1445624960
+      - X: -890000000
+        Y: -1445624960
+      - X: -890000000
+        Y: -1450000000
+      - X: -890625024
+        Y: -1450000000
+      - X: -890625024
+        Y: -1445624960
+      - X: -899374976
+        Y: -1445624960
+      - X: -900000000
+        Y: -1446249984
+      - X: -900000000
+        Y: -1447500032
+      - X: -910000000
+        Y: -1447500032
+      - X: -910000000
+        Y: -1446875008
+      - X: -912499968
+        Y: -1445624960
+      - X: -920000000
+        Y: -1445624960
+      - X: -920000000
+        Y: -1450000000
+      - X: -920625024
+        Y: -1450000000
+      - X: -920625024
+        Y: -1445624960
+      - X: -929374976
+        Y: -1445624960
+      - X: -930000000
+        Y: -1446249984
+      - X: -930000000
+        Y: -1446875008
+      - X: -932499968
+        Y: -1445624960
+      - X: -940000000
+        Y: -1445624960
+      - X: -940000000
+        Y: -1450000000
+      - X: -940625024
+        Y: -1450000000
+      - X: -940625024
+        Y: -1445624960
+      - X: -949374976
+        Y: -1445624960
+      - X: -950000000
+        Y: -1446249984
+      - X: -950000000
+        Y: -1447500032
+      - X: -960000000
+        Y: -1447500032
+      - X: -960000000
+        Y: -1446875008
+      - X: -962499968
+        Y: -1445624960
+      - X: -970000000
+        Y: -1445624960
+      - X: -970000000
+        Y: -1450000000
+      - X: -970625024
+        Y: -1450000000
+      - X: -970625024
+        Y: -1445624960
+      - X: -979374976
+        Y: -1445624960
+      - X: -980000000
+        Y: -1446249984
+      - X: -980000000
+        Y: -1446875008
+      - X: -982499968
+        Y: -1445624960
+      - X: -990000000
+        Y: -1445624960
+      - X: -990000000
+        Y: -1450000000
+      - X: -990625024
+        Y: -1450000000
+      - X: -990625024
+        Y: -1445624960
+      - X: -999374976
+        Y: -1445624960
+      - X: -1000000000
+        Y: -1446249984
+      - X: -1000000000
+        Y: -1447500032
+      - X: -1010000000
+        Y: -1447500032
+      - X: -1010000000
+        Y: -1446875008
+      - X: -1012499968
+        Y: -1445624960
+      - X: -1020000000
+        Y: -1445624960
+      - X: -1020000000
+        Y: -1450000000
+      - X: -1020625024
+        Y: -1450000000
+      - X: -1020625024
+        Y: -1445624960
+      - X: -1029374976
+        Y: -1445624960
+      - X: -1030000000
+        Y: -1446249984
+      - X: -1030000000
+        Y: -1446875008
+      - X: -1032499968
+        Y: -1445624960
+      - X: -1040000000
+        Y: -1445624960
+      - X: -1040000000
+        Y: -1450000000
+      - X: -1040625024
+        Y: -1450000000
+      - X: -1040625024
+        Y: -1445624960
+      - X: -1049374976
+        Y: -1445624960
+      - X: -1050000000
+        Y: -1446249984
+      - X: -1050000000
+        Y: -1447500032
+      - X: -1060000000
+        Y: -1447500032
+      - X: -1060000000
+        Y: -1446875008
+      - X: -1062499968
+        Y: -1445624960
+      - X: -1070000000
+        Y: -1445624960
+      - X: -1070000000
+        Y: -1450000000
+      - X: -1070625024
+        Y: -1450000000
+      - X: -1070625024
+        Y: -1445624960
+      - X: -1079374976
+        Y: -1445624960
+      - X: -1080000000
+        Y: -1446249984
+      - X: -1080000000
+        Y: -1446875008
+      - X: -1082499968
+        Y: -1445624960
+      - X: -1090000000
+        Y: -1445624960
+      - X: -1090000000
+        Y: -1450000000
+      - X: -1090625024
+        Y: -1450000000
+      - X: -1090625024
+        Y: -1445624960
+      - X: -1099374976
+        Y: -1445624960
+      - X: -1100000000
+        Y: -1446249984
+      - X: -1100000000
+        Y: -1447500032
+      - X: -1110000000
+        Y: -1447500032
+      - X: -1110000000
+        Y: -1446875008
+      - X: -1112499968
+        Y: -1445624960
+      - X: -1120000000
+        Y: -1445624960
+      - X: -1120000000
+        Y: -1450000000
+      - X: -1120625024
+        Y: -1450000000
+      - X: -1120625024
+        Y: -1445624960
+      - X: -1129374976
+        Y: -1445624960
+      - X: -1130000000
+        Y: -1446249984
+      - X: -1130000000
+        Y: -1446875008
+      - X: -1132499968
+        Y: -1445624960
+      - X: -1140000000
+        Y: -1445624960
+      - X: -1140000000
+        Y: -1450000000
+      - X: -1140625024
+        Y: -1450000000
+      - X: -1140625024
+        Y: -1445624960
+      - X: -1149374976
+        Y: -1445624960
+      - X: -1150000000
+        Y: -1446249984
+      - X: -1150000000
+        Y: -1447500032
+      - X: -1160000000
+        Y: -1447500032
+      - X: -1160000000
+        Y: -1446875008
+      - X: -1162499968
+        Y: -1445624960
+      - X: -1170000000
+        Y: -1445624960
+      - X: -1170000000
+        Y: -1450000000
+      - X: -1170625024
+        Y: -1450000000
+      - X: -1170625024
+        Y: -1445624960
+      - X: -1179374976
+        Y: -1445624960
+      - X: -1180000000
+        Y: -1446249984
+      - X: -1180000000
+        Y: -1446875008
+      - X: -1182499968
+        Y: -1445624960
+      - X: -1190000000
+        Y: -1445624960
+      - X: -1190000000
+        Y: -1450000000
+      - X: -1190625024
+        Y: -1450000000
+      - X: -1190625024
+        Y: -1445624960
+      - X: -1199374976
+        Y: -1445624960
+      - X: -1200000000
+        Y: -1446249984
+      - X: -1200000000
+        Y: -1447500032
+      - X: -1210000000
+        Y: -1447500032
+      - X: -1210000000
+        Y: -1446875008
+      - X: -1212499968
+        Y: -1445624960
+      - X: -1220000000
+        Y: -1445624960
+      - X: -1220000000
+        Y: -1450000000
+      - X: -1220625024
+        Y: -1450000000
+      - X: -1220625024
+        Y: -1445624960
+      - X: -1229374976
+        Y: -1445624960
+      - X: -1230000000
+        Y: -1446249984
+      - X: -1230000000
+        Y: -1446875008
+      - X: -1232499968
+        Y: -1445624960
+      - X: -1240000000
+        Y: -1445624960
+      - X: -1240000000
+        Y: -1450000000
+      - X: -1240625024
+        Y: -1450000000
+      - X: -1240625024
+        Y: -1445624960
+      - X: -1249374976
+        Y: -1445624960
+      - X: -1250000000
+        Y: -1446249984
+      - X: -1250000000
+        Y: -1447500032
+      - X: -1260000000
+        Y: -1447500032
+      - X: -1260000000
+        Y: -1446875008
+      - X: -1262499968
+        Y: -1445624960
+      - X: -1270000000
+        Y: -1445624960
+      - X: -1270000000
+        Y: -1450000000
+      - X: -1293750016
+        Y: -1450000000
+      - X: -1297500032
+        Y: -1456249984
+      - X: -1297500032
+        Y: -1460000000
+      - X: -1300000000
+        Y: -1465624960
+      - X: -1300000000
+        Y: -1796875008
+      - X: -1302499968
+        Y: -1795624960
+      - X: -1310000000
+        Y: -1795624960
+      - X: -1310000000
+        Y: -1800000000
+      - X: -1310625024
+        Y: -1800000000
+      - X: -1310625024
+        Y: -1795624960
+      - X: -1319374976
+        Y: -1795624960
+      - X: -1320000000
+        Y: -1796249984
+      - X: -1320000000
+        Y: -1797500032
+      - X: -1330000000
+        Y: -1797500032
+      - X: -1330000000
+        Y: -1796875008
+      - X: -1332499968
+        Y: -1795624960
+      - X: -1340000000
+        Y: -1795624960
+      - X: -1340000000
+        Y: -1796875008
+      - X: -1342499968
+        Y: -1795624960
+      - X: -1350000000
+        Y: -1795624960
+      - X: -1350000000
+        Y: -1800000000
+      - X: -1350625024
+        Y: -1800000000
+      - X: -1350625024
+        Y: -1795624960
+      - X: -1359374976
+        Y: -1795624960
+      - X: -1360000000
+        Y: -1796249984
+      - X: -1360000000
+        Y: -1797500032
+      - X: -1370000000
+        Y: -1797500032
+      - X: -1370000000
+        Y: -1796875008
+      - X: -1372499968
+        Y: -1795624960
+      - X: -1380000000
+        Y: -1795624960
+      - X: -1380000000
+        Y: -1800000000
+      - X: -1380625024
+        Y: -1800000000
+      - X: -1380625024
+        Y: -1795624960
+      - X: -1389374976
+        Y: -1795624960
+      - X: -1390000000
+        Y: -1796249984
+      - X: -1390000000
+        Y: -1796875008
+      - X: -1392499968
+        Y: -1795624960
+      - X: -1400000000
+        Y: -1795624960
+      - X: -1400000000
+        Y: -1800000000
+      - X: -1400625024
+        Y: -1800000000
+      - X: -1400625024
+        Y: -1795624960
+      - X: -1409374976
+        Y: -1795624960
+      - X: -1410000000
+        Y: -1796249984
+      - X: -1410000000
+        Y: -1797500032
+      - X: -1420000000
+        Y: -1797500032
+      - X: -1420000000
+        Y: -1796875008
+      - X: -1422499968
+        Y: -1795624960
+      - X: -1430000000
+        Y: -1795624960
+      - X: -1430000000
+        Y: -1800000000
+      - X: -1430625024
+        Y: -1800000000
+      - X: -1430625024
+        Y: -1795624960
+      - X: -1439374976
+        Y: -1795624960
+      - X: -1440000000
+        Y: -1796249984
+      - X: -1440000000
+        Y: -1796875008
+      - X: -1442499968
+        Y: -1795624960
+      - X: -1450000000
+        Y: -1795624960
+      - X: -1450000000
+        Y: -1800000000
+      - X: -1450625024
+        Y: -1800000000
+      - X: -1450625024
+        Y: -1795624960
+      - X: -1459374976
+        Y: -1795624960
+      - X: -1460000000
+        Y: -1796249984
+      - X: -1460000000
+        Y: -1797500032
+      - X: -1470000000
+        Y: -1797500032
+      - X: -1470000000
+        Y: -1796875008
+      - X: -1472499968
+        Y: -1795624960
+      - X: -1480000000
+        Y: -1795624960
+      - X: -1480000000
+        Y: -1800000000
+      - X: -1480625024
+        Y: -1800000000
+      - X: -1480625024
+        Y: -1795624960
+      - X: -1489374976
+        Y: -1795624960
+      - X: -1490000000
+        Y: -1796249984
+      - X: -1490000000
+        Y: -1796875008
+      - X: -1492499968
+        Y: -1795624960
+      - X: -1500000000
+        Y: -1795624960
+      - X: -1500000000
+        Y: -1800000000
+      - X: -1500625024
+        Y: -1800000000
+      - X: -1500625024
+        Y: -1795624960
+      - X: -1509374976
+        Y: -1795624960
+      - X: -1510000000
+        Y: -1796249984
+      - X: -1510000000
+        Y: -1797500032
+      - X: -1520000000
+        Y: -1797500032
+      - X: -1520000000
+        Y: -1796875008
+      - X: -1522499968
+        Y: -1795624960
+      - X: -1530000000
+        Y: -1795624960
+      - X: -1530000000
+        Y: -1800000000
+      - X: -1530625024
+        Y: -1800000000
+      - X: -1530625024
+        Y: -1795624960
+      - X: -1539374976
+        Y: -1795624960
+      - X: -1540000000
+        Y: -1796249984
+      - X: -1540000000
+        Y: -1796875008
+      - X: -1542499968
+        Y: -1795624960
+      - X: -1550000000
+        Y: -1795624960
+      - X: -1550000000
+        Y: -1800000000
+      - X: -1550625024
+        Y: -1800000000
+      - X: -1550625024
+        Y: -1795624960
+      - X: -1559374976
+        Y: -1795624960
+      - X: -1560000000
+        Y: -1796249984
+      - X: -1560000000
+        Y: -1797500032
+      - X: -1570000000
+        Y: -1797500032
+      - X: -1570000000
+        Y: -1796875008
+      - X: -1572499968
+        Y: -1795624960
+      - X: -1580000000
+        Y: -1795624960
+      - X: -1580000000
+        Y: -1800000000
+      - X: -1580625024
+        Y: -1800000000
+      - X: -1580625024
+        Y: -1795624960
+      - X: -1589374976
+        Y: -1795624960
+      - X: -1590000000
+        Y: -1796249984
+      - X: -1590000000
+        Y: -1796875008
+      - X: -1592499968
+        Y: -1795624960
+      - X: -1600000000
+        Y: -1795624960
+      - X: -1600000000
+        Y: -1800000000
+      - X: -1600625024
+        Y: -1800000000
+      - X: -1600625024
+        Y: -1795624960
+      - X: -1609374976
+        Y: -1795624960
+      - X: -1610000000
+        Y: -1796249984
+      - X: -1610000000
+        Y: -1797500032
+      - X: -1620000000
+        Y: -1797500032
+      - X: -1620000000
+        Y: -1796875008
+      - X: -1622499968
+        Y: -1795624960
+      - X: -1630000000
+        Y: -1795624960
+      - X: -1630000000
+        Y: -1800000000
+      - X: -1630625024
+        Y: -1800000000
+      - X: -1630625024
+        Y: -1795624960
+      - X: -1639374976
+        Y: -1795624960
+      - X: -1640000000
+        Y: -1796249984
+      - X: -1640000000
+        Y: -1796875008
+      - X: -1642499968
+        Y: -1795624960
+      - X: -1650000000
+        Y: -1795624960
+      - X: -1650000000
+        Y: -1800000000
+      - X: -1650625024
+        Y: -1800000000
+      - X: -1650625024
+        Y: -1795624960
+      - X: -1659374976
+        Y: -1795624960
+      - X: -1660000000
+        Y: -1796249984
+      - X: -1660000000
+        Y: -1797500032
+      - X: -1670000000
+        Y: -1797500032
+      - X: -1670000000
+        Y: -1796875008
+      - X: -1672499968
+        Y: -1795624960
+      - X: -1680000000
+        Y: -1795624960
+      - X: -1680000000
+        Y: -1800000000
+      - X: -1680625024
+        Y: -1800000000
+      - X: -1680625024
+        Y: -1795624960
+      - X: -1689374976
+        Y: -1795624960
+      - X: -1690000000
+        Y: -1796249984
+      - X: -1690000000
+        Y: -1796875008
+      - X: -1692499968
+        Y: -1795624960
+      - X: -1700000000
+        Y: -1795624960
+      - X: -1700000000
+        Y: -1800000000
+      - X: -1700625024
+        Y: -1800000000
+      - X: -1700625024
+        Y: -1795624960
+      - X: -1709374976
+        Y: -1795624960
+      - X: -1710000000
+        Y: -1796249984
+      - X: -1710000000
+        Y: -1797500032
+      - X: -1720000000
+        Y: -1797500032
+      - X: -1720000000
+        Y: -1796875008
+      - X: -1722499968
+        Y: -1795624960
+      - X: -1730000000
+        Y: -1795624960
+      - X: -1730000000
+        Y: -1800000000
+      - X: -1730625024
+        Y: -1800000000
+      - X: -1730625024
+        Y: -1795624960
+      - X: -1739374976
+        Y: -1795624960
+      - X: -1740000000
+        Y: -1796249984
+      - X: -1740000000
+        Y: -1796875008
+      - X: -1742499968
+        Y: -1795624960
+      - X: -1750000000
+        Y: -1795624960
+      - X: -1750000000
+        Y: -1800000000
+      - X: -1750625024
+        Y: -1800000000
+      - X: -1750625024
+        Y: -1795624960
+      - X: -1759374976
+        Y: -1795624960
+      - X: -1760000000
+        Y: -1796249984
+      - X: -1760000000
+        Y: -1797500032
+      - X: -1770000000
+        Y: -1797500032
+      - X: -1770000000
+        Y: -1796875008
+      - X: -1772499968
+        Y: -1795624960
+      - X: -1780000000
+        Y: -1795624960
+      - X: -1780000000
+        Y: -1800000000
+      - X: -1780625024
+        Y: -1800000000
+      - X: -1780625024
+        Y: -1795624960
+      - X: -1789374976
+        Y: -1795624960
+      - X: -1790000000
+        Y: -1796249984
+      - X: -1790000000
+        Y: -1796875008
+      - X: -1792499968
+        Y: -1795624960
+      - X: -1800000000
+        Y: -1795624960
+      - X: -1800000000
+        Y: -1800000000
+      - X: -1800625024
+        Y: -1800000000
+      - X: -1800625024
+        Y: -1795624960
+      - X: -1809374976
+        Y: -1795624960
+      - X: -1810000000
+        Y: -1796249984
+      - X: -1810000000
+        Y: -1797500032
+      - X: -1820000000
+        Y: -1797500032
+      - X: -1820000000
+        Y: -1796875008
+      - X: -1822499968
+        Y: -1795624960
+      - X: -1830000000
+        Y: -1795624960
+      - X: -1830000000
+        Y: -1800000000
+      - X: -1830625024
+        Y: -1800000000
+      - X: -1830625024
+        Y: -1795624960
+      - X: -1839374976
+        Y: -1795624960
+      - X: -1840000000
+        Y: -1796249984
+      - X: -1840000000
+        Y: -1796875008
+      - X: -1842499968
+        Y: -1795624960
+      - X: -1850000000
+        Y: -1795624960
+      - X: -1850000000
+        Y: -1800000000
+      - X: -1850625024
+        Y: -1800000000
+      - X: -1850625024
+        Y: -1795624960
+      - X: -1859374976
+        Y: -1795624960
+      - X: -1860000000
+        Y: -1796249984
+      - X: -1860000000
+        Y: -1797500032
+      - X: -1870000000
+        Y: -1797500032
+      - X: -1870000000
+        Y: -1796875008
+      - X: -1872499968
+        Y: -1795624960
+      - X: -1880000000
+        Y: -1795624960
+      - X: -1880000000
+        Y: -1800000000
+      - X: -1880625024
+        Y: -1800000000
+      - X: -1880625024
+        Y: -1795624960
+      - X: -1889374976
+        Y: -1795624960
+      - X: -1890000000
+        Y: -1796249984
+      - X: -1890000000
+        Y: -1796875008
+      - X: -1892499968
+        Y: -1795624960
+      - X: -1900000000
+        Y: -1795624960
+      - X: -1900000000
+        Y: -1800000000
+      - X: -1900625024
+        Y: -1800000000
+      - X: -1900625024
+        Y: -1795624960
+      - X: -1909374976
+        Y: -1795624960
+      - X: -1910000000
+        Y: -1796249984
+      - X: -1910000000
+        Y: -1797500032
+      - X: -1920000000
+        Y: -1797500032
+      - X: -1920000000
+        Y: -1796875008
+      - X: -1922499968
+        Y: -1795624960
+      - X: -1930000000
+        Y: -1795624960
+      - X: -1930000000
+        Y: -1800000000
+      - X: -1930625024
+        Y: -1800000000
+      - X: -1930625024
+        Y: -1795624960
+      - X: -1939374976
+        Y: -1795624960
+      - X: -1940000000
+        Y: -1796249984
+      - X: -1940000000
+        Y: -1796875008
+      - X: -1942499968
+        Y: -1795624960
+      - X: -1950000000
+        Y: -1795624960
+      - X: -1950000000
+        Y: -1800000000
+      - X: -1950625024
+        Y: -1800000000
+      - X: -1950625024
+        Y: -1795624960
+      - X: -1959374976
+        Y: -1795624960
+      - X: -1960000000
+        Y: -1796249984
+      - X: -1960000000
+        Y: -1797500032
+      - X: -1970000000
+        Y: -1797500032
+      - X: -1970000000
+        Y: -1796875008
+      - X: -1972499968
+        Y: -1795624960
+      - X: -1980000000
+        Y: -1795624960
+      - X: -1980000000
+        Y: -1800000000
+      - X: -1980625024
+        Y: -1800000000
+      - X: -1980625024
+        Y: -1795624960
+      - X: -1989374976
+        Y: -1795624960
+      - X: -1990000000
+        Y: -1796249984
+      - X: -1990000000
+        Y: -1796875008
+      - X: -1992499968
+        Y: -1795624960
+      - X: -2000000000
+        Y: -1795624960
+      - X: -2000000000
+        Y: -1800000000
+      - X: -2000625024
+        Y: -1800000000
+      - X: -2000625024
+        Y: -1795624960
+      - X: -2009374976
+        Y: -1795624960
+      - X: -2010000000
+        Y: -1796249984
+      - X: -2010000000
+        Y: -1797500032
+      - X: -2020000000
+        Y: -1797500032
+      - X: -2020000000
+        Y: -1796875008
+      - X: -2022499968
+        Y: -1795624960
+      - X: -2030000000
+        Y: -1795624960
+      - X: -2030000000
+        Y: -1800000000
+      - X: -2030625024
+        Y: -1800000000
+      - X: -2030625024
+        Y: -1795624960
+      - X: -2039374976
+        Y: -1795624960
+      - X: -2040000000
+        Y: -1796249984
+      - X: -2040000000
+        Y: -1796875008
+      - X: -2042499968
+        Y: -1795624960
+      - X: -2050000000
+        Y: -1795624960
+      - X: -2050000000
+        Y: -1800000000
+      - X: -2050625024
+        Y: -1800000000
+      - X: -2050625024
+        Y: -1795624960
+      - X: -2059374976
+        Y: -1795624960
+      - X: -2060000000
+        Y: -1796249984
+      - X: -2060000000
+        Y: -1797500032
+      - X: -2070000000
+        Y: -1797500032
+      - X: -2070000000
+        Y: -1796875008
+      - X: -2072499968
+        Y: -1795624960
+      - X: -2080000000
+        Y: -1795624960
+      - X: -2080000000
+        Y: -1800000000
+      - X: -2080625024
+        Y: -1800000000
+      - X: -2080625024
+        Y: -1795624960
+      - X: -2089374976
+        Y: -1795624960
+      - X: -2090000000
+        Y: -1796249984
+      - X: -2090000000
+        Y: -1796875008
+      - X: -2092499968
+        Y: -1795624960
+      - X: -2100000000
+        Y: -1795624960
+      - X: -2100000000
+        Y: -1800000000
+      - X: -2100625024
+        Y: -1800000000
+      - X: -2100625024
+        Y: -1795624960
+      - X: -2109374976
+        Y: -1795624960
+      - X: -2110000000
+        Y: -1796249984
+      - X: -2110000000
+        Y: -1797500032
+      - X: -2120000000
+        Y: -1797500032
+      - X: -2120000000
+        Y: -1796875008
+      - X: -2122499968
+        Y: -1795624960
+      - X: -2130000000
+        Y: -1795624960
+      - X: -2130000000
+        Y: -1800000000
+      - X: -2130625024
+        Y: -1800000000
+      - X: -2130625024
+        Y: -1795624960
+      - X: -2139374976
+        Y: -1795624960
+      - X: -2140000000
+        Y: -1796249984
+      - X: -2140000000
+        Y: -1796875008
+      - X: -2142499968
+        Y: -1795624960
+      - X: -2150000128
+        Y: -1795624960
+      - X: -2150000128
+        Y: -1800000000
+      - X: -2150625024
+        Y: -1800000000
+      - X: -2150625024
+        Y: -1795624960
+      - X: -2159375104
+        Y: -1795624960
+      - X: -2160000000
+        Y: -1796249984
+      - X: -2160000000
+        Y: -1797500032
+      - X: -2169999872
+        Y: -1797500032
+      - X: -2169999872
+        Y: -1796875008
+      - X: -2172499968
+        Y: -1795624960
+      - X: -2180000000
+        Y: -1795624960
+      - X: -2180000000
+        Y: -1800000000
+      - X: -2180624896
+        Y: -1800000000
+      - X: -2180624896
+        Y: -1795624960
+      - X: -2189374976
+        Y: -1795624960
+      - X: -2190000128
+        Y: -1796249984
+      - X: -2190000128
+        Y: -1796875008
+      - X: -2192499968
+        Y: -1795624960
+      - X: -2200000000
+        Y: -1795624960
+      - X: -2200000000
+        Y: -1800000000
+      - X: -2200624896
+        Y: -1800000000
+      - X: -2200624896
+        Y: -1795624960
+      - X: -2209374976
+        Y: -1795624960
+      - X: -2209999872
+        Y: -1796249984
+      - X: -2209999872
+        Y: -1797500032
+      - X: -2220000000
+        Y: -1797500032
+      - X: -2220000000
+        Y: -1796875008
+      - X: -2222500096
+        Y: -1795624960
+      - X: -2230000128
+        Y: -1795624960
+      - X: -2230000128
+        Y: -1800000000
+      - X: -2230625024
+        Y: -1800000000
+      - X: -2230625024
+        Y: -1795624960
+      - X: -2239375104
+        Y: -1795624960
+      - X: -2240000000
+        Y: -1796249984
+      - X: -2240000000
+        Y: -1796875008
+      - X: -2242500096
+        Y: -1795624960
+      - X: -2249999872
+        Y: -1795624960
+      - X: -2249999872
+        Y: -1800000000
+      - X: -2250625024
+        Y: -1800000000
+      - X: -2250625024
+        Y: -1795624960
+      - X: -2259375104
+        Y: -1795624960
+      - X: -2260000000
+        Y: -1796249984
+      - X: -2260000000
+        Y: -1797500032
+      - X: -2270000128
+        Y: -1797500032
+      - X: -2270000128
+        Y: -1796875008
+      - X: -2272499968
+        Y: -1795624960
+      - X: -2280000000
+        Y: -1795624960
+      - X: -2280000000
+        Y: -1800000000
+      - X: -2280624896
+        Y: -1800000000
+      - X: -2280624896
+        Y: -1795624960
+      - X: -2289374976
+        Y: -1795624960
+      - X: -2289999872
+        Y: -1796249984
+      - X: -2289999872
+        Y: -1796875008
+      - X: -2292499968
+        Y: -1795624960
+      - X: -2300000000
+        Y: -1795624960
+      - X: -2300000000
+        Y: -1800000000
+      - X: -2300624896
+        Y: -1800000000
+      - X: -2300624896
+        Y: -1795624960
+      - X: -2309374976
+        Y: -1795624960
+      - X: -2310000128
+        Y: -1796249984
+      - X: -2310000128
+        Y: -1797500032
+      - X: -2320000000
+        Y: -1797500032
+      - X: -2320000000
+        Y: -1796875008
+      - X: -2322500096
+        Y: -1795624960
+      - X: -2329999872
+        Y: -1795624960
+      - X: -2329999872
+        Y: -1800000000
+      - X: -2330625024
+        Y: -1800000000
+      - X: -2330625024
+        Y: -1795624960
+      - X: -2339375104
+        Y: -1795624960
+      - X: -2340000000
+        Y: -1796249984
+      - X: -2340000000
+        Y: -1796875008
+      - X: -2342500096
+        Y: -1795624960
+      - X: -2350000128
+        Y: -1795624960
+      - X: -2350000128
+        Y: -1800000000
+      - X: -2350625024
+        Y: -1800000000
+      - X: -2350625024
+        Y: -1795624960
+      - X: -2359375104
+        Y: -1795624960
+      - X: -2360000000
+        Y: -1796249984
+      - X: -2360000000
+        Y: -1797500032
+      - X: -2369999872
+        Y: -1797500032
+      - X: -2369999872
+        Y: -1796875008
+      - X: -2372499968
+        Y: -1795624960
+      - X: -2380000000
+        Y: -1795624960
+      - X: -2380000000
+        Y: -1800000000
+      - X: -2380624896
+        Y: -1800000000
+      - X: -2380624896
+        Y: -1795624960
+      - X: -2389374976
+        Y: -1795624960
+      - X: -2390000128
+        Y: -1796249984
+      - X: -2390000128
+        Y: -1796875008
+      - X: -2392499968
+        Y: -1795624960
+      - X: -2400000000
+        Y: -1795624960
+      - X: -2400000000
+        Y: -1800000000
+      - X: -2400624896
+        Y: -1800000000
+      - X: -2400624896
+        Y: -1795624960
+      - X: -2409374976
+        Y: -1795624960
+      - X: -2409999872
+        Y: -1796249984
+      - X: -2409999872
+        Y: -1797500032
+      - X: -2420000000
+        Y: -1797500032
+      - X: -2420000000
+        Y: -1796875008
+      - X: -2422500096
+        Y: -1795624960
+      - X: -2430000128
+        Y: -1795624960
+      - X: -2430000128
+        Y: -1800000000
+      - X: -2430625024
+        Y: -1800000000
+      - X: -2430625024
+        Y: -1795624960
+      - X: -2439375104
+        Y: -1795624960
+      - X: -2440000000
+        Y: -1796249984
+      - X: -2440000000
+        Y: -1796875008
+      - X: -2442500096
+        Y: -1795624960
+      - X: -2449999872
+        Y: -1795624960
+      - X: -2449999872
+        Y: -1800000000
+      - X: -2450625024
+        Y: -1800000000
+      - X: -2450625024
+        Y: -1795624960
+      - X: -2459375104
+        Y: -1795624960
+      - X: -2460000000
+        Y: -1796249984
+      - X: -2460000000
+        Y: -1797500032
+      - X: -2470000128
+        Y: -1797500032
+      - X: -2470000128
+        Y: -1796875008
+      - X: -2472499968
+        Y: -1795624960
+      - X: -2480000000
+        Y: -1795624960
+      - X: -2480000000
+        Y: -1800000000
+      - X: -2480624896
+        Y: -1800000000
+      - X: -2480624896
+        Y: -1795624960
+      - X: -2489374976
+        Y: -1795624960
+      - X: -2489999872
+        Y: -1796249984
+      - X: -2489999872
+        Y: -1796875008
+      - X: -2492499968
+        Y: -1795624960
+      - X: -2500000000
+        Y: -1795624960
+      - X: -2500000000
+        Y: -1800000000
+      - X: -2500624896
+        Y: -1800000000
+      - X: -2500624896
+        Y: -1795624960
+      - X: -2509374976
+        Y: -1795624960
+      - X: -2510000128
+        Y: -1796249984
+      - X: -2510000128
+        Y: -1796875008
+      - X: -2512499968
+        Y: -1795624960
+      - X: -2520000000
+        Y: -1795624960
+      - X: -2520000000
+        Y: -1796875008
+      - X: -2522500096
+        Y: -1795624960
+      - X: -2529999872
+        Y: -1795624960
+      - X: -2529999872
+        Y: -1800000000
+      - X: -2530625024
+        Y: -1800000000
+      - X: -2530625024
+        Y: -1795624960
+      - X: -2539375104
+        Y: -1795624960
+      - X: -2540000000
+        Y: -1796249984
+      - X: -2540000000
+        Y: -1800000000
+      - X: -2540624896
+        Y: -1800000000
+      - X: -2540624896
+        Y: -1795624960
+      - X: -2549374976
+        Y: -1795624960
+      - X: -2550000128
+        Y: -1796249984
+      - X: -2550000128
+        Y: -1796875008
+      - X: -2552499968
+        Y: -1795624960
+      - X: -2560000000
+        Y: -1795624960
+      - X: -2560000000
+        Y: -1800000000
+      - X: -2560624896
+        Y: -1800000000
+      - X: -2560624896
+        Y: -1795624960
+      - X: -2569374976
+        Y: -1795624960
+      - X: -2569999872
+        Y: -1796249984
+      - X: -2569999872
+        Y: -1797500032
+      - X: -2580000000
+        Y: -1797500032
+      - X: -2580000000
+        Y: -1796875008
+      - X: -2582500096
+        Y: -1795624960
+      - X: -2590000128
+        Y: -1795624960
+      - X: -2590000128
+        Y: -1800000000
+      - X: -2590625024
+        Y: -1800000000
+      - X: -2590625024
+        Y: -1795624960
+      - X: -2599375104
+        Y: -1795624960
+      - X: -2600000000
+        Y: -1796249984
+      - X: -2600000000
+        Y: -1796875008
+      - X: -2602500096
+        Y: -1795624960
+      - X: -2609999872
+        Y: -1795624960
+      - X: -2609999872
+        Y: -1800000000
+      - X: -2610625024
+        Y: -1800000000
+      - X: -2610625024
+        Y: -1795624960
+      - X: -2619375104
+        Y: -1795624960
+      - X: -2620000000
+        Y: -1796249984
+      - X: -2620000000
+        Y: -1797500032
+      - X: -2630000128
+        Y: -1797500032
+      - X: -2630000128
+        Y: -1796875008
+      - X: -2632499968
+        Y: -1795624960
+      - X: -2640000000
+        Y: -1795624960
+      - X: -2640000000
+        Y: -1800000000
+      - X: -2640624896
+        Y: -1800000000
+      - X: -2640624896
+        Y: -1795624960
+      - X: -2649374976
+        Y: -1795624960
+      - X: -2649999872
+        Y: -1796249984
+      - X: -2649999872
+        Y: -1796875008
+      - X: -2652499968
+        Y: -1795624960
+      - X: -2660000000
+        Y: -1795624960
+      - X: -2660000000
+        Y: -1800000000
+      - X: -2660624896
+        Y: -1800000000
+      - X: -2660624896
+        Y: -1795624960
+      - X: -2669374976
+        Y: -1795624960
+      - X: -2670000128
+        Y: -1796249984
+      - X: -2670000128
+        Y: -1796875008
+      - X: -2672499968
+        Y: -1795624960
+      - X: -2680000000
+        Y: -1795624960
+      - X: -2680000000
+        Y: -1796875008
+      - X: -2682500096
+        Y: -1795624960
+      - X: -2689999872
+        Y: -1795624960
+      - X: -2689999872
+        Y: -1800000000
+      - X: -2690625024
+        Y: -1800000000
+      - X: -2690625024
+        Y: -1795624960
+      - X: -2699375104
+        Y: -1795624960
+      - X: -2700000000
+        Y: -1796249984
+      - X: -2700000000
+        Y: -1800000000
+      - X: -2700624896
+        Y: -1800000000
+      - X: -2700624896
+        Y: -1795624960
+      - X: -2709374976
+        Y: -1795624960
+      - X: -2710000128
+        Y: -1796249984
+      - X: -2710000128
+        Y: -1796875008
+      - X: -2712499968
+        Y: -1795624960
+      - X: -2720000000
+        Y: -1795624960
+      - X: -2720000000
+        Y: -1800000000
+      - X: -2720624896
+        Y: -1800000000
+      - X: -2720624896
+        Y: -1795624960
+      - X: -2729374976
+        Y: -1795624960
+      - X: -2729999872
+        Y: -1796249984
+      - X: -2729999872
+        Y: -1797500032
+      - X: -2740000000
+        Y: -1797500032
+      - X: -2740000000
+        Y: -1796875008
+      - X: -2742500096
+        Y: -1795624960
+      - X: -2750000128
+        Y: -1795624960
+      - X: -2750000128
+        Y: -1800000000
+      - X: -2750625024
+        Y: -1800000000
+      - X: -2750625024
+        Y: -1795624960
+      - X: -2759375104
+        Y: -1795624960
+      - X: -2760000000
+        Y: -1796249984
+      - X: -2760000000
+        Y: -1796875008
+      - X: -2762500096
+        Y: -1795624960
+      - X: -2769999872
+        Y: -1795624960
+      - X: -2769999872
+        Y: -1800000000
+      - X: -2770625024
+        Y: -1800000000
+      - X: -2770625024
+        Y: -1795624960
+      - X: -2779375104
+        Y: -1795624960
+      - X: -2780000000
+        Y: -1796249984
+      - X: -2780000000
+        Y: -1797500032
+      - X: -2790000128
+        Y: -1797500032
+      - X: -2790000128
+        Y: -1796875008
+      - X: -2792499968
+        Y: -1795624960
+      - X: -2800000000
+        Y: -1795624960
+      - X: -2800000000
+        Y: -1800000000
+      - X: -2800624896
+        Y: -1800000000
+      - X: -2800624896
+        Y: -1795624960
+      - X: -2809374976
+        Y: -1795624960
+      - X: -2809999872
+        Y: -1796249984
+      - X: -2809999872
+        Y: -1796875008
+      - X: -2812499968
+        Y: -1795624960
+      - X: -2820000000
+        Y: -1795624960
+      - X: -2820000000
+        Y: -1800000000
+      - X: -2820624896
+        Y: -1800000000
+      - X: -2820624896
+        Y: -1795624960
+      - X: -2829374976
+        Y: -1795624960
+      - X: -2830000128
+        Y: -1796249984
+      - X: -2830000128
+        Y: -1796875008
+      - X: -2832499968
+        Y: -1795624960
+      - X: -2840000000
+        Y: -1795624960
+      - X: -2840000000
+        Y: -1796875008
+      - X: -2842500096
+        Y: -1795624960
+      - X: -2849999872
+        Y: -1795624960
+      - X: -2849999872
+        Y: -1800000000
+      - X: -2850625024
+        Y: -1800000000
+      - X: -2850625024
+        Y: -1795624960
+      - X: -2859375104
+        Y: -1795624960
+      - X: -2860000000
+        Y: -1796249984
+      - X: -2860000000
+        Y: -1800000000
+      - X: -2860624896
+        Y: -1800000000
+      - X: -2860624896
+        Y: -1795624960
+      - X: -2869374976
+        Y: -1795624960
+      - X: -2870000128
+        Y: -1796249984
+      - X: -2870000128
+        Y: -1796875008
+      - X: -2872499968
+        Y: -1795624960
+      - X: -2880000000
+        Y: -1795624960
+      - X: -2880000000
+        Y: -1800000000
+      - X: -2880624896
+        Y: -1800000000
+      - X: -2880624896
+        Y: -1795624960
+      - X: -2889374976
+        Y: -1795624960
+      - X: -2889999872
+        Y: -1796249984
+      - X: -2889999872
+        Y: -1797500032
+      - X: -2900000000
+        Y: -1797500032
+      - X: -2900000000
+        Y: -1796875008
+      - X: -2902500096
+        Y: -1795624960
+      - X: -2910000128
+        Y: -1795624960
+      - X: -2910000128
+        Y: -1800000000
+      - X: -2910625024
+        Y: -1800000000
+      - X: -2910625024
+        Y: -1795624960
+      - X: -2919375104
+        Y: -1795624960
+      - X: -2920000000
+        Y: -1796249984
+      - X: -2920000000
+        Y: -1796875008
+      - X: -2922500096
+        Y: -1795624960
+      - X: -2929999872
+        Y: -1795624960
+      - X: -2929999872
+        Y: -1800000000
+      - X: -2930625024
+        Y: -1800000000
+      - X: -2930625024
+        Y: -1795624960
+      - X: -2939375104
+        Y: -1795624960
+      - X: -2940000000
+        Y: -1796249984
+      - X: -2940000000
+        Y: -1797500032
+      - X: -2950000128
+        Y: -1797500032
+      - X: -2950000128
+        Y: -1796875008
+      - X: -2952499968
+        Y: -1795624960
+      - X: -2960000000
+        Y: -1795624960
+      - X: -2960000000
+        Y: -1800000000
+      - X: -2960624896
+        Y: -1800000000
+      - X: -2960624896
+        Y: -1795624960
+      - X: -2969374976
+        Y: -1795624960
+      - X: -2969999872
+        Y: -1796249984
+      - X: -2969999872
+        Y: -1796875008
+      - X: -2972499968
+        Y: -1795624960
+      - X: -2980000000
+        Y: -1795624960
+      - X: -2980000000
+        Y: -1800000000
+      - X: -2980624896
+        Y: -1800000000
+      - X: -2980624896
+        Y: -1795624960
+      - X: -2989374976
+        Y: -1795624960
+      - X: -2990000128
+        Y: -1796249984
+      - X: -2990000128
+        Y: -1796875008
+      - X: -2992499968
+        Y: -1795624960
+      - X: -3000000000
+        Y: -1795624960
+      - X: -3000000000
+        Y: -1796875008
+      - X: -3002500096
+        Y: -1795624960
+      - X: -3009999872
+        Y: -1795624960
+      - X: -3009999872
+        Y: -1800000000
+      - X: -3010625024
+        Y: -1800000000
+      - X: -3010625024
+        Y: -1795624960
+      - X: -3019375104
+        Y: -1795624960
+      - X: -3020000000
+        Y: -1796249984
+      - X: -3020000000
+        Y: -1800000000
+      - X: -3020624896
+        Y: -1800000000
+      - X: -3020624896
+        Y: -1795624960
+      - X: -3029374976
+        Y: -1795624960
+      - X: -3030000128
+        Y: -1796249984
+      - X: -3030000128
+        Y: -1796875008
+      - X: -3032499968
+        Y: -1795624960
+      - X: -3040000000
+        Y: -1795624960
+      - X: -3040000000
+        Y: -1800000000
+      - X: -3040624896
+        Y: -1800000000
+      - X: -3040624896
+        Y: -1795624960
+      - X: -3049374976
+        Y: -1795624960
+      - X: -3049999872
+        Y: -1796249984
+      - X: -3049999872
+        Y: -1797500032
+      - X: -3060000000
+        Y: -1797500032
+      - X: -3060000000
+        Y: -1796875008
+      - X: -3062500096
+        Y: -1795624960
+      - X: -3070000128
+        Y: -1795624960
+      - X: -3070000128
+        Y: -1800000000
+      - X: -3070625024
+        Y: -1800000000
+      - X: -3070625024
+        Y: -1795624960
+      - X: -3079375104
+        Y: -1795624960
+      - X: -3080000000
+        Y: -1796249984
+      - X: -3080000000
+        Y: -1796875008
+      - X: -3082500096
+        Y: -1795624960
+      - X: -3089999872
+        Y: -1795624960
+      - X: -3089999872
+        Y: -1800000000
+      - X: -3090625024
+        Y: -1800000000
+      - X: -3090625024
+        Y: -1795624960
+      - X: -3099375104
+        Y: -1795624960
+      - X: -3100000000
+        Y: -1796249984
+      - X: -3100000000
+        Y: -1797500032
+      - X: -3110000128
+        Y: -1797500032
+      - X: -3110000128
+        Y: -1796875008
+      - X: -3112499968
+        Y: -1795624960
+      - X: -3120000000
+        Y: -1795624960
+      - X: -3120000000
+        Y: -1800000000
+      - X: -3120624896
+        Y: -1800000000
+      - X: -3120624896
+        Y: -1795624960
+      - X: -3129374976
+        Y: -1795624960
+      - X: -3129999872
+        Y: -1796249984
+      - X: -3129999872
+        Y: -1796875008
+      - X: -3132499968
+        Y: -1795624960
+      - X: -3140000000
+        Y: -1795624960
+      - X: -3140000000
+        Y: -1800000000
+      - X: -3140624896
+        Y: -1800000000
+      - X: -3140624896
+        Y: -1795624960
+      - X: -3149374976
+        Y: -1795624960
+      - X: -3150000128
+        Y: -1796249984
+      - X: -3150000128
+        Y: -1796875008
+      - X: -3152499968
+        Y: -1795624960
+      - X: -3160000000
+        Y: -1795624960
+      - X: -3160000000
+        Y: -1796875008
+      - X: -3162500096
+        Y: -1795624960
+      - X: -3169999872
+        Y: -1795624960
+      - X: -3169999872
+        Y: -1800000000
+      - X: -3170625024
+        Y: -1800000000
+      - X: -3170625024
+        Y: -1795624960
+      - X: -3179375104
+        Y: -1795624960
+      - X: -3180000000
+        Y: -1796249984
+      - X: -3180000000
+        Y: -1796875008
+      - X: -3182500096
+        Y: -1795624960
+      - X: -3190000128
+        Y: -1795624960
+      - X: -3190000128
+        Y: -1800000000
+      - X: -3190625024
+        Y: -1800000000
+      - X: -3190625024
+        Y: -1795624960
+      - X: -3199375104
+        Y: -1795624960
+      - X: -3200000000
+        Y: -1796249984
+      - X: -3200000000
+        Y: -1796875008
+      - X: -3202500096
+        Y: -1795624960
+      - X: -3209999872
+        Y: -1795624960
+      - X: -3209999872
+        Y: -1800000000
+      - X: -3210625024
+        Y: -1800000000
+      - X: -3210625024
+        Y: -1795624960
+      - X: -3219375104
+        Y: -1795624960
+      - X: -3220000000
+        Y: -1796249984
+      - X: -3220000000
+        Y: -1797500032
+      - X: -3230000128
+        Y: -1797500032
+      - X: -3230000128
+        Y: -1796875008
+      - X: -3232499968
+        Y: -1795624960
+      - X: -3240000000
+        Y: -1795624960
+      - X: -3240000000
+        Y: -1800000000
+      - X: -3240624896
+        Y: -1800000000
+      - X: -3240624896
+        Y: -1795624960
+      - X: -3249374976
+        Y: -1795624960
+      - X: -3249999872
+        Y: -1796249984
+      - X: -3249999872
+        Y: -1796875008
+      - X: -3252499968
+        Y: -1795624960
+      - X: -3260000000
+        Y: -1795624960
+      - X: -3260000000
+        Y: -1800000000
+      - X: -3260624896
+        Y: -1800000000
+      - X: -3260624896
+        Y: -1795624960
+      - X: -3269374976
+        Y: -1795624960
+      - X: -3270000128
+        Y: -1796249984
+      - X: -3270000128
+        Y: -1797500032
+      - X: -3280000000
+        Y: -1797500032
+      - X: -3280000000
+        Y: -1796875008
+      - X: -3282500096
+        Y: -1795624960
+      - X: -3289999872
+        Y: -1795624960
+      - X: -3289999872
+        Y: -1800000000
+      - X: -3290625024
+        Y: -1800000000
+      - X: -3290625024
+        Y: -1795624960
+      - X: -3299375104
+        Y: -1795624960
+      - X: -3300000000
+        Y: -1796249984
+      - X: -3300000000
+        Y: -1796875008
+      - X: -3302500096
+        Y: -1795624960
+      - X: -3310000128
+        Y: -1795624960
+      - X: -3310000128
+        Y: -1800000000
+      - X: -3310625024
+        Y: -1800000000
+      - X: -3310625024
+        Y: -1795624960
+      - X: -3319375104
+        Y: -1795624960
+      - X: -3320000000
+        Y: -1796249984
+      - X: -3320000000
+        Y: -1797500032
+      - X: -3329999872
+        Y: -1797500032
+      - X: -3329999872
+        Y: -1796875008
+      - X: -3332499968
+        Y: -1795624960
+      - X: -3340000000
+        Y: -1795624960
+      - X: -3340000000
+        Y: -1800000000
+      - X: -3340624896
+        Y: -1800000000
+      - X: -3340624896
+        Y: -1795624960
+      - X: -3349374976
+        Y: -1795624960
+      - X: -3350000128
+        Y: -1796249984
+      - X: -3350000128
+        Y: -1796875008
+      - X: -3352499968
+        Y: -1795624960
+      - X: -3360000000
+        Y: -1795624960
+      - X: -3360000000
+        Y: -1800000000
+      - X: -3360624896
+        Y: -1800000000
+      - X: -3360624896
+        Y: -1795624960
+      - X: -3369374976
+        Y: -1795624960
+      - X: -3369999872
+        Y: -1796249984
+      - X: -3369999872
+        Y: -1797500032
+      - X: -3380000000
+        Y: -1797500032
+      - X: -3380000000
+        Y: -1796875008
+      - X: -3382500096
+        Y: -1795624960
+      - X: -3390000128
+        Y: -1795624960
+      - X: -3390000128
+        Y: -1800000000
+      - X: -3390625024
+        Y: -1800000000
+      - X: -3390625024
+        Y: -1795624960
+      - X: -3399375104
+        Y: -1795624960
+      - X: -3400000000
+        Y: -1796249984
+      - X: -3400000000
+        Y: -1796875008
+      - X: -3402500096
+        Y: -1795624960
+      - X: -3409999872
+        Y: -1795624960
+      - X: -3409999872
+        Y: -1800000000
+      - X: -3410625024
+        Y: -1800000000
+      - X: -3410625024
+        Y: -1795624960
+      - X: -3419375104
+        Y: -1795624960
+      - X: -3420000000
+        Y: -1796249984
+      - X: -3420000000
+        Y: -1797500032
+      - X: -3430000128
+        Y: -1797500032
+      - X: -3430000128
+        Y: -1796875008
+      - X: -3432499968
+        Y: -1795624960
+      - X: -3440000000
+        Y: -1795624960
+      - X: -3440000000
+        Y: -1800000000
+      - X: -3440624896
+        Y: -1800000000
+      - X: -3440624896
+        Y: -1795624960
+      - X: -3449374976
+        Y: -1795624960
+      - X: -3449999872
+        Y: -1796249984
+      - X: -3449999872
+        Y: -1796875008
+      - X: -3452499968
+        Y: -1795624960
+      - X: -3460000000
+        Y: -1795624960
+      - X: -3460000000
+        Y: -1800000000
+      - X: -3460624896
+        Y: -1800000000
+      - X: -3460624896
+        Y: -1795624960
+      - X: -3469374976
+        Y: -1795624960
+      - X: -3470000128
+        Y: -1796249984
+      - X: -3470000128
+        Y: -1796875008
+      - X: -3472499968
+        Y: -1795624960
+      - X: -3480000000
+        Y: -1795624960
+      - X: -3480000000
+        Y: -1796875008
+      - X: -3482500096
+        Y: -1795624960
+      - X: -3489999872
+        Y: -1795624960
+      - X: -3489999872
+        Y: -1800000000
+      - X: -3490625024
+        Y: -1800000000
+      - X: -3490625024
+        Y: -1795624960
+      - X: -3499375104
+        Y: -1795624960
+      - X: -3500000000
+        Y: -1796249984
+      - X: -3500000000
+        Y: -1800000000
+      - X: -3500624896
+        Y: -1800000000
+      - X: -3500624896
+        Y: -1795624960
+      - X: -3509374976
+        Y: -1795624960
+      - X: -3510000128
+        Y: -1796249984
+      - X: -3510000128
+        Y: -1796875008
+      - X: -3512499968
+        Y: -1795624960
+      - X: -3520000000
+        Y: -1795624960
+      - X: -3520000000
+        Y: -1800000000
+      - X: -3520624896
+        Y: -1800000000
+      - X: -3520624896
+        Y: -1795624960
+      - X: -3529374976
+        Y: -1795624960
+      - X: -3529999872
+        Y: -1796249984
+      - X: -3529999872
+        Y: -1797500032
+      - X: -3540000000
+        Y: -1797500032
+      - X: -3540000000
+        Y: -1796875008
+      - X: -3542500096
+        Y: -1795624960
+      - X: -3550000128
+        Y: -1795624960
+      - X: -3550000128
+        Y: -1800000000
+      - X: -3550625024
+        Y: -1800000000
+      - X: -3550625024
+        Y: -1795624960
+      - X: -3559375104
+        Y: -1795624960
+      - X: -3560000000
+        Y: -1796249984
+      - X: -3560000000
+        Y: -1796875008
+      - X: -3562500096
+        Y: -1795624960
+      - X: -3569999872
+        Y: -1795624960
+      - X: -3569999872
+        Y: -1800000000
+      - X: -3570625024
+        Y: -1800000000
+      - X: -3570625024
+        Y: -1795624960
+      - X: -3579375104
+        Y: -1795624960
+      - X: -3580000000
+        Y: -1796249984
+      - X: -3580000000
+        Y: -1797500032
+      - X: -3590000128
+        Y: -1797500032
+      - X: -3590000128
+        Y: -1796875008
+      - X: -3592499968
+        Y: -1795624960
+      - X: -3600000000
+        Y: -1795624960
+      - X: -3600000000
+        Y: -1800000000
+      - X: -3600624896
+        Y: -1800000000
+      - X: -3600624896
+        Y: -1795624960
+      - X: -3609374976
+        Y: -1795624960
+      - X: -3609999872
+        Y: -1796249984
+      - X: -3609999872
+        Y: -1796875008
+      - X: -3612499968
+        Y: -1795624960
+      - X: -3620000000
+        Y: -1795624960
+      - X: -3620000000
+        Y: -1800000000
+      - X: -3620624896
+        Y: -1800000000
+      - X: -3620624896
+        Y: -1795624960
+      - X: -3629374976
+        Y: -1795624960
+      - X: -3630000128
+        Y: -1796249984
+      - X: -3630000128
+        Y: -1796875008
+      - X: -3632499968
+        Y: -1795624960
+      - X: -3640000000
+        Y: -1795624960
+      - X: -3640000000
+        Y: -1796875008
+      - X: -3642500096
+        Y: -1795624960
+      - X: -3649999872
+        Y: -1795624960
+      - X: -3649999872
+        Y: -1800000000
+      - X: -3650625024
+        Y: -1800000000
+      - X: -3650625024
+        Y: -1795624960
+      - X: -3659375104
+        Y: -1795624960
+      - X: -3660000000
+        Y: -1796249984
+      - X: -3660000000
+        Y: -1800000000
+      - X: -3660624896
+        Y: -1800000000
+      - X: -3660624896
+        Y: -1795624960
+      - X: -3669374976
+        Y: -1795624960
+      - X: -3670000128
+        Y: -1796249984
+      - X: -3670000128
+        Y: -1796875008
+      - X: -3672499968
+        Y: -1795624960
+      - X: -3680000000
+        Y: -1795624960
+      - X: -3680000000
+        Y: -1800000000
+      - X: -3680624896
+        Y: -1800000000
+      - X: -3680624896
+        Y: -1795624960
+      - X: -3689374976
+        Y: -1795624960
+      - X: -3689999872
+        Y: -1796249984
+      - X: -3689999872
+        Y: -1797500032
+      - X: -3700000000
+        Y: -1797500032
+      - X: -3700000000
+        Y: -1796875008
+      - X: -3702500096
+        Y: -1795624960
+      - X: -3710000128
+        Y: -1795624960
+      - X: -3710000128
+        Y: -1800000000
+      - X: -3710625024
+        Y: -1800000000
+      - X: -3710625024
+        Y: -1795624960
+      - X: -3719375104
+        Y: -1795624960
+      - X: -3720000000
+        Y: -1796249984
+      - X: -3720000000
+        Y: -1796875008
+      - X: -3722500096
+        Y: -1795624960
+      - X: -3729999872
+        Y: -1795624960
+      - X: -3729999872
+        Y: -1800000000
+      - X: -3730625024
+        Y: -1800000000
+      - X: -3730625024
+        Y: -1795624960
+      - X: -3739375104
+        Y: -1795624960
+      - X: -3740000000
+        Y: -1796249984
+      - X: -3740000000
+        Y: -1797500032
+      - X: -3750000128
+        Y: -1797500032
+      - X: -3750000128
+        Y: -1796875008
+      - X: -3752499968
+        Y: -1795624960
+      - X: -3760000000
+        Y: -1795624960
+      - X: -3760000000
+        Y: -1800000000
+      - X: -3760624896
+        Y: -1800000000
+      - X: -3760624896
+        Y: -1795624960
+      - X: -3769374976
+        Y: -1795624960
+      - X: -3769999872
+        Y: -1796249984
+      - X: -3769999872
+        Y: -1796875008
+      - X: -3772499968
+        Y: -1795624960
+      - X: -3780000000
+        Y: -1795624960
+      - X: -3780000000
+        Y: -1800000000
+      - X: -3780624896
+        Y: -1800000000
+      - X: -3780624896
+        Y: -1795624960
+      - X: -3789374976
+        Y: -1795624960
+      - X: -3790000128
+        Y: -1796249984
+      - X: -3790000128
+        Y: -1796875008
+      - X: -3792499968
+        Y: -1795624960
+      - X: -3800000000
+        Y: -1795624960
+      - X: -3800000000
+        Y: -1796875008
+      - X: -3802500096
+        Y: -1795624960
+      - X: -3809999872
+        Y: -1795624960
+      - X: -3809999872
+        Y: -1800000000
+      - X: -3810625024
+        Y: -1800000000
+      - X: -3810625024
+        Y: -1795624960
+      - X: -3819375104
+        Y: -1795624960
+      - X: -3820000000
+        Y: -1796249984
+      - X: -3820000000
+        Y: -1800000000
+      - X: -3820624896
+        Y: -1800000000
+      - X: -3820624896
+        Y: -1795624960
+      - X: -3829374976
+        Y: -1795624960
+      - X: -3830000128
+        Y: -1796249984
+      - X: -3830000128
+        Y: -1796875008
+      - X: -3832499968
+        Y: -1795624960
+      - X: -3840000000
+        Y: -1795624960
+      - X: -3840000000
+        Y: -1800000000
+      - X: -3840624896
+        Y: -1800000000
+      - X: -3840624896
+        Y: -1795624960
+      - X: -3849374976
+        Y: -1795624960
+      - X: -3849999872
+        Y: -1796249984
+      - X: -3849999872
+        Y: -1797500032
+      - X: -3860000000
+        Y: -1797500032
+      - X: -3860000000
+        Y: -1796875008
+      - X: -3862500096
+        Y: -1795624960
+      - X: -3870000128
+        Y: -1795624960
+      - X: -3870000128
+        Y: -1800000000
+      - X: -3870625024
+        Y: -1800000000
+      - X: -3870625024
+        Y: -1795624960
+      - X: -3879375104
+        Y: -1795624960
+      - X: -3880000000
+        Y: -1796249984
+      - X: -3880000000
+        Y: -1796875008
+      - X: -3882500096
+        Y: -1795624960
+      - X: -3889999872
+        Y: -1795624960
+      - X: -3889999872
+        Y: -1800000000
+      - X: -3890625024
+        Y: -1800000000
+      - X: -3890625024
+        Y: -1795624960
+      - X: -3899375104
+        Y: -1795624960
+      - X: -3900000000
+        Y: -1796249984
+      - X: -3900000000
+        Y: -1797500032
+      - X: -3910000128
+        Y: -1797500032
+      - X: -3910000128
+        Y: -1796875008
+      - X: -3912499968
+        Y: -1795624960
+      - X: -3920000000
+        Y: -1795624960
+      - X: -3920000000
+        Y: -1800000000
+      - X: -3920624896
+        Y: -1800000000
+      - X: -3920624896
+        Y: -1795624960
+      - X: -3929374976
+        Y: -1795624960
+      - X: -3929999872
+        Y: -1796249984
+      - X: -3929999872
+        Y: -1796875008
+      - X: -3932499968
+        Y: -1795624960
+      - X: -3940000000
+        Y: -1795624960
+      - X: -3940000000
+        Y: -1800000000
+      - X: -3940624896
+        Y: -1800000000
+      - X: -3940624896
+        Y: -1795624960
+      - X: -3949374976
+        Y: -1795624960
+      - X: -3950000128
+        Y: -1796249984
+      - X: -3950000128
+        Y: -1796875008
+      - X: -3952499968
+        Y: -1795624960
+      - X: -3960000000
+        Y: -1795624960
+      - X: -3960000000
+        Y: -1796875008
+      - X: -3962500096
+        Y: -1795624960
+      - X: -3969999872
+        Y: -1795624960
+      - X: -3969999872
+        Y: -1800000000
+      - X: -3970625024
+        Y: -1800000000
+      - X: -3970625024
+        Y: -1795624960
+      - X: -3979375104
+        Y: -1795624960
+      - X: -3980000000
+        Y: -1796249984
+      - X: -3980000000
+        Y: -1800000000
+      - X: -3980624896
+        Y: -1800000000
+      - X: -3980624896
+        Y: -1795624960
+      - X: -3989374976
+        Y: -1795624960
+      - X: -3990000128
+        Y: -1796249984
+      - X: -3990000128
+        Y: -1796875008
+      - X: -3992499968
+        Y: -1795624960
+      - X: -4000000000
+        Y: -1795624960
+      - X: -4000000000
+        Y: -1800000000
+      - X: -4000624896
+        Y: -1800000000
+      - X: -4000624896
+        Y: -1795624960
+      - X: -4009374976
+        Y: -1795624960
+      - X: -4009999872
+        Y: -1796249984
+      - X: -4009999872
+        Y: -1797500032
+      - X: -4020000000
+        Y: -1797500032
+      - X: -4020000000
+        Y: -1796875008
+      - X: -4022500096
+        Y: -1795624960
+      - X: -4030000128
+        Y: -1795624960
+      - X: -4030000128
+        Y: -1800000000
+      - X: -4030625024
+        Y: -1800000000
+      - X: -4030625024
+        Y: -1795624960
+      - X: -4039375104
+        Y: -1795624960
+      - X: -4040000000
+        Y: -1796249984
+      - X: -4040000000
+        Y: -1796875008
+      - X: -4042500096
+        Y: -1795624960
+      - X: -4049999872
+        Y: -1795624960
+      - X: -4049999872
+        Y: -1800000000
+      - X: -4050625024
+        Y: -1800000000
+      - X: -4050625024
+        Y: -1795624960
+      - X: -4059375104
+        Y: -1795624960
+      - X: -4060000000
+        Y: -1796249984
+      - X: -4060000000
+        Y: -1797500032
+      - X: -4070000128
+        Y: -1797500032
+      - X: -4070000128
+        Y: -1796875008
+      - X: -4072499968
+        Y: -1795624960
+      - X: -4080000000
+        Y: -1795624960
+      - X: -4080000000
+        Y: -1800000000
+      - X: -4080624896
+        Y: -1800000000
+      - X: -4080624896
+        Y: -1795624960
+      - X: -4089374976
+        Y: -1795624960
+      - X: -4089999872
+        Y: -1796249984
+      - X: -4089999872
+        Y: -1796875008
+      - X: -4092499968
+        Y: -1795624960
+      - X: -4100000000
+        Y: -1795624960
+      - X: -4100000000
+        Y: -1800000000
+      - X: -4100624896
+        Y: -1800000000
+      - X: -4100624896
+        Y: -1795624960
+      - X: -4109374976
+        Y: -1795624960
+      - X: -4110000128
+        Y: -1796249984
+      - X: -4110000128
+        Y: -1796875008
+      - X: -4112499968
+        Y: -1795624960
+      - X: -4120000000
+        Y: -1795624960
+      - X: -4120000000
+        Y: -1796875008
+      - X: -4122500096
+        Y: -1795624960
+      - X: -4129999872
+        Y: -1795624960
+      - X: -4129999872
+        Y: -1800000000
+      - X: -4130625024
+        Y: -1800000000
+      - X: -4130625024
+        Y: -1795624960
+      - X: -4139375104
+        Y: -1795624960
+      - X: -4140000000
+        Y: -1796249984
+      - X: -4140000000
+        Y: -1800000000
+      - X: -4140624896
+        Y: -1800000000
+      - X: -4140624896
+        Y: -1795624960
+      - X: -4149374976
+        Y: -1795624960
+      - X: -4150000128
+        Y: -1796249984
+      - X: -4150000128
+        Y: -1796875008
+      - X: -4152499968
+        Y: -1795624960
+      - X: -4160000000
+        Y: -1795624960
+      - X: -4160000000
+        Y: -1800000000
+      - X: -4160624896
+        Y: -1800000000
+      - X: -4160624896
+        Y: -1795624960
+      - X: -4169374976
+        Y: -1795624960
+      - X: -4169999872
+        Y: -1796249984
+      - X: -4169999872
+        Y: -1797500032
+      - X: -4180000000
+        Y: -1797500032
+      - X: -4180000000
+        Y: -1796875008
+      - X: -4182500096
+        Y: -1795624960
+      - X: -4190000128
+        Y: -1795624960
+      - X: -4190000128
+        Y: -1800000000
+      - X: -4190625024
+        Y: -1800000000
+      - X: -4190625024
+        Y: -1795624960
+      - X: -4199375104
+        Y: -1795624960
+      - X: -4200000000
+        Y: -1796249984
+      - X: -4200000000
+        Y: -1796875008
+      - X: -4202500096
+        Y: -1795624960
+      - X: -4209999872
+        Y: -1795624960
+      - X: -4209999872
+        Y: -1800000000
+      - X: -4210625024
+        Y: -1800000000
+      - X: -4210625024
+        Y: -1795624960
+      - X: -4219375104
+        Y: -1795624960
+      - X: -4220000000
+        Y: -1796249984
+      - X: -4220000000
+        Y: -1796875008
+      - X: -4222500096
+        Y: -1795624960
+      - X: -4230000128
+        Y: -1795624960
+      - X: -4230000128
+        Y: -1796875008
+      - X: -4232499968
+        Y: -1795624960
+      - X: -4240000000
+        Y: -1795624960
+      - X: -4240000000
+        Y: -1800000000
+      - X: -4240624896
+        Y: -1800000000
+      - X: -4240624896
+        Y: -1795624960
+      - X: -4249374976
+        Y: -1795624960
+      - X: -4249999872
+        Y: -1796249984
+      - X: -4249999872
+        Y: -1800000000
+      - X: -4250625024
+        Y: -1800000000
+      - X: -4250625024
+        Y: -1795624960
+      - X: -4259375104
+        Y: -1795624960
+      - X: -4260000000
+        Y: -1796249984
+      - X: -4260000000
+        Y: -1796875008
+      - X: -4262500096
+        Y: -1795624960
+      - X: -4270000128
+        Y: -1795624960
+      - X: -4270000128
+        Y: -1800000000
+      - X: -4270625024
+        Y: -1800000000
+      - X: -4270625024
+        Y: -1795624960
+      - X: -4279375104
+        Y: -1795624960
+      - X: -4280000000
+        Y: -1796249984
+      - X: -4280000000
+        Y: -1797500032
+      - X: -4289999872
+        Y: -1797500032
+      - X: -4289999872
+        Y: -1796875008
+      - X: -4292499968
+        Y: -1795624960
+      - X: -4300000256
+        Y: -1795624960
+      - X: -4300000256
+        Y: -1800000000
+      - X: -4300624896
+        Y: -1800000000
+      - X: -4300624896
+        Y: -1795624960
+      - X: -4309374976
+        Y: -1795624960
+      - X: -4310000128
+        Y: -1796249984
+      - X: -4310000128
+        Y: -1796875008
+      - X: -4312500224
+        Y: -1795624960
+      - X: -4320000000
+        Y: -1795624960
+      - X: -4320000000
+        Y: -1800000000
+      - X: -4320625152
+        Y: -1800000000
+      - X: -4320625152
+        Y: -1795624960
+      - X: -4329375232
+        Y: -1795624960
+      - X: -4329999872
+        Y: -1796249984
+      - X: -4329999872
+        Y: -1796875008
+      - X: -4332499968
+        Y: -1795624960
+      - X: -4339999744
+        Y: -1795624960
+      - X: -4339999744
+        Y: -1796875008
+      - X: -4342499840
+        Y: -1795624960
+      - X: -4350000128
+        Y: -1795624960
+      - X: -4350000128
+        Y: -1800000000
+      - X: -4350624768
+        Y: -1800000000
+      - X: -4350624768
+        Y: -1795624960
+      - X: -4359374848
+        Y: -1795624960
+      - X: -4360000000
+        Y: -1796249984
+      - X: -4360000000
+        Y: -1800000000
+      - X: -4360625152
+        Y: -1800000000
+      - X: -4360625152
+        Y: -1795624960
+      - X: -4369375232
+        Y: -1795624960
+      - X: -4369999872
+        Y: -1796249984
+      - X: -4369999872
+        Y: -1796875008
+      - X: -4372499968
+        Y: -1795624960
+      - X: -4380000256
+        Y: -1795624960
+      - X: -4380000256
+        Y: -1800000000
+      - X: -4380624896
+        Y: -1800000000
+      - X: -4380624896
+        Y: -1795624960
+      - X: -4389374976
+        Y: -1795624960
+      - X: -4390000128
+        Y: -1796249984
+      - X: -4390000128
+        Y: -1797500032
+      - X: -4400000000
+        Y: -1797500032
+      - X: -4400000000
+        Y: -1796875008
+      - X: -4402500096
+        Y: -1795624960
+      - X: -4409999872
+        Y: -1795624960
+      - X: -4409999872
+        Y: -1800000000
+      - X: -4410625024
+        Y: -1800000000
+      - X: -4410625024
+        Y: -1795624960
+      - X: -4419375104
+        Y: -1795624960
+      - X: -4419999744
+        Y: -1796249984
+      - X: -4419999744
+        Y: -1796875008
+      - X: -4422499840
+        Y: -1795624960
+      - X: -4430000128
+        Y: -1795624960
+      - X: -4430000128
+        Y: -1800000000
+      - X: -4430624768
+        Y: -1800000000
+      - X: -4430624768
+        Y: -1795624960
+      - X: -4439374848
+        Y: -1795624960
+      - X: -4440000000
+        Y: -1796249984
+      - X: -4440000000
+        Y: -1796875008
+      - X: -4442500096
+        Y: -1795624960
+      - X: -4449999872
+        Y: -1795624960
+      - X: -4449999872
+        Y: -1796875008
+      - X: -4452499968
+        Y: -1795624960
+      - X: -4460000256
+        Y: -1795624960
+      - X: -4460000256
+        Y: -1800000000
+      - X: -4460624896
+        Y: -1800000000
+      - X: -4460624896
+        Y: -1795624960
+      - X: -4469374976
+        Y: -1795624960
+      - X: -4470000128
+        Y: -1796249984
+      - X: -4470000128
+        Y: -1800000000
+      - X: -4470624768
+        Y: -1800000000
+      - X: -4470624768
+        Y: -1795624960
+      - X: -4479374848
+        Y: -1795624960
+      - X: -4480000000
+        Y: -1796249984
+      - X: -4480000000
+        Y: -1796875008
+      - X: -4482500096
+        Y: -1795624960
+      - X: -4489999872
+        Y: -1795624960
+      - X: -4489999872
+        Y: -1800000000
+      - X: -4490625024
+        Y: -1800000000
+      - X: -4490625024
+        Y: -1795624960
+      - X: -4499375104
+        Y: -1795624960
+      - X: -4499999744
+        Y: -1796249984
+      - X: -4499999744
+        Y: -1796875008
+      - X: -4502499840
+        Y: -1795624960
+      - X: -4510000128
+        Y: -1795624960
+      - X: -4510000128
+        Y: -1796875008
+      - X: -4512500224
+        Y: -1795624960
+      - X: -4520000000
+        Y: -1795624960
+      - X: -4520000000
+        Y: -1800000000
+      - X: -4520625152
+        Y: -1800000000
+      - X: -4520625152
+        Y: -1795624960
+      - X: -4529375232
+        Y: -1795624960
+      - X: -4529999872
+        Y: -1796249984
+      - X: -4529999872
+        Y: -1800000000
+      - X: -4530625024
+        Y: -1800000000
+      - X: -4530625024
+        Y: -1795624960
+      - X: -4539375104
+        Y: -1795624960
+      - X: -4540000256
+        Y: -1796249984
+      - X: -4540000256
+        Y: -1796875008
+      - X: -4542499840
+        Y: -1795624960
+      - X: -4550000128
+        Y: -1795624960
+      - X: -4550000128
+        Y: -1800000000
+      - X: -4550624768
+        Y: -1800000000
+      - X: -4550624768
+        Y: -1795624960
+      - X: -4559374848
+        Y: -1795624960
+      - X: -4560000000
+        Y: -1796249984
+      - X: -4560000000
+        Y: -1797500032
+      - X: -4572499968
+        Y: -1797500032
+      - X: -4573749760
+        Y: -1798749952
+      - X: -4573749760
+        Y: -1800000000
+      - X: -4577500160
+        Y: -1808125056
+      - X: -4577500160
+        Y: -1810000000
+      - X: -4573749760
+        Y: -1810000000
+      - X: -4577500160
+        Y: -1818125056
+      - X: -4577500160
+        Y: -1820000000
+      - X: -4578124800
+        Y: -1820000000
+      - X: -4579999744
+        Y: -1822499968
+      - X: -4579999744
+        Y: -1700000000
+      - X: -4582499840
+        Y: -1700000000
+      - X: -4582499840
+        Y: -1690000000
+      - X: -4580624896
+        Y: -1690000000
+      - X: -4579999744
+        Y: -1689374976
+      - X: -4579999744
+        Y: -1680000000
+      - X: -4580624896
+        Y: -1680000000
+      - X: -4580624896
+        Y: -1677500032
+      - X: -4581250048
+        Y: -1676249984
+      - X: -4582499840
+        Y: -1670000000
+      - X: -4582499840
+        Y: -1660000000
+      - X: -4580624896
+        Y: -1660000000
+      - X: -4579999744
+        Y: -1659374976
+      - X: -4579999744
+        Y: -1650000000
+      - X: -4580624896
+        Y: -1650000000
+      - X: -4580624896
+        Y: -1647500032
+      - X: -4581250048
+        Y: -1646249984
+      - X: -4582499840
+        Y: -1640000000
+      - X: -4582499840
+        Y: -1630000000
+      - X: -4580624896
+        Y: -1630000000
+      - X: -4579999744
+        Y: -1629374976
+      - X: -4579999744
+        Y: -1620000000
+      - X: -4580624896
+        Y: -1620000000
+      - X: -4580624896
+        Y: -1617500032
+      - X: -4581250048
+        Y: -1616249984
+      - X: -4582499840
+        Y: -1610000000
+      - X: -4582499840
+        Y: -1600000000
+      - X: -4580624896
+        Y: -1600000000
+      - X: -4579999744
+        Y: -1599374976
+      - X: -4579999744
+        Y: -1590000000
+      - X: -4580624896
+        Y: -1590000000
+      - X: -4580624896
+        Y: -1587500032
+      - X: -4581250048
+        Y: -1586249984
+      - X: -4582499840
+        Y: -1580000000
+      - X: -4582499840
+        Y: -1570000000
+      - X: -4580624896
+        Y: -1570000000
+      - X: -4579999744
+        Y: -1569374976
+      - X: -4579999744
+        Y: -1560000000
+      - X: -4580624896
+        Y: -1560000000
+      - X: -4580624896
+        Y: -1557500032
+      - X: -4581250048
+        Y: -1556249984
+      - X: -4582499840
+        Y: -1550000000
+      - X: -4582499840
+        Y: -1530000000
+      - X: -4580624896
+        Y: -1530000000
+      - X: -4579999744
+        Y: -1529374976
+      - X: -4579999744
+        Y: -1520000000
+      - X: -4580624896
+        Y: -1520000000
+      - X: -4580624896
+        Y: -1517500032
+      - X: -4581250048
+        Y: -1516249984
+      - X: -4582499840
+        Y: -1510000000
+      - X: -4582499840
+        Y: -1500000000
+      - X: -4580624896
+        Y: -1500000000
+      - X: -4579999744
+        Y: -1499374976
+      - X: -4579999744
+        Y: -1490000000
+      - X: -4580624896
+        Y: -1490000000
+      - X: -4580624896
+        Y: -1487500032
+      - X: -4581250048
+        Y: -1486249984
+      - X: -4582499840
+        Y: -1480000000
+      - X: -4582499840
+        Y: -1470000000
+      - X: -4580624896
+        Y: -1470000000
+      - X: -4579999744
+        Y: -1469374976
+      - X: -4579999744
+        Y: -1460000000
+      - X: -4580624896
+        Y: -1460000000
+      - X: -4580624896
+        Y: -1457500032
+      - X: -4581250048
+        Y: -1456249984
+      - X: -4582499840
+        Y: -1450000000
+      - X: -4582499840
+        Y: -1440000000
+      - X: -4580624896
+        Y: -1440000000
+      - X: -4579999744
+        Y: -1439374976
+      - X: -4579999744
+        Y: -1430000000
+      - X: -4580624896
+        Y: -1430000000
+      - X: -4580624896
+        Y: -1427500032
+      - X: -4581250048
+        Y: -1426249984
+      - X: -4582499840
+        Y: -1420000000
+      - X: -4582499840
+        Y: -1400000000
+      - X: -4580624896
+        Y: -1400000000
+      - X: -4579999744
+        Y: -1399374976
+      - X: -4579999744
+        Y: -1390000000
+      - X: -4580624896
+        Y: -1390000000
+      - X: -4580624896
+        Y: -1387500032
+      - X: -4581250048
+        Y: -1386249984
+      - X: -4582499840
+        Y: -1380000000
+      - X: -4582499840
+        Y: -1370000000
+      - X: -4580624896
+        Y: -1370000000
+      - X: -4579999744
+        Y: -1369374976
+      - X: -4579999744
+        Y: -1360000000
+      - X: -4580624896
+        Y: -1360000000
+      - X: -4580624896
+        Y: -1357500032
+      - X: -4581250048
+        Y: -1356249984
+      - X: -4582499840
+        Y: -1350000000
+      - X: -4582499840
+        Y: -1340000000
+      - X: -4580624896
+        Y: -1340000000
+      - X: -4579999744
+        Y: -1339374976
+      - X: -4579999744
+        Y: -1330000000
+      - X: -4580624896
+        Y: -1330000000
+      - X: -4580624896
+        Y: -1327500032
+      - X: -4581250048
+        Y: -1326249984
+      - X: -4582499840
+        Y: -1320000000
+      - X: -4582499840
+        Y: -1310000000
+      - X: -4580624896
+        Y: -1310000000
+      - X: -4579999744
+        Y: -1309374976
+      - X: -4579999744
+        Y: -1300000000
+      - X: -4580624896
+        Y: -1300000000
+      - X: -4580624896
+        Y: -1297500032
+      - X: -4581250048
+        Y: -1296249984
+      - X: -4582499840
+        Y: -1290000000
+      - X: -4582499840
+        Y: -1280000000
+      - X: -4580624896
+        Y: -1280000000
+      - X: -4579999744
+        Y: -1279374976
+      - X: -4579999744
+        Y: -1270000000
+      - X: -4580624896
+        Y: -1270000000
+      - X: -4580624896
+        Y: -1267500032
+      - X: -4581250048
+        Y: -1266249984
+      - X: -4582499840
+        Y: -1260000000
+      - X: -4582499840
+        Y: -1250000000
+      - X: -4580624896
+        Y: -1250000000
+      - X: -4579999744
+        Y: -1249374976
+      - X: -4579999744
+        Y: -1240000000
+      - X: -4580624896
+        Y: -1240000000
+      - X: -4580624896
+        Y: -1237500032
+      - X: -4581250048
+        Y: -1236249984
+      - X: -4582499840
+        Y: -1230000000
+      - X: -4582499840
+        Y: -1220000000
+      - X: -4580624896
+        Y: -1220000000
+      - X: -4579999744
+        Y: -1219374976
+      - X: -4579999744
+        Y: -1210000000
+      - X: -4580624896
+        Y: -1210000000
+      - X: -4580624896
+        Y: -1207500032
+      - X: -4581250048
+        Y: -1206249984
+      - X: -4582499840
+        Y: -1200000000
+      - X: -4582499840
+        Y: -1190000000
+      - X: -4580624896
+        Y: -1190000000
+      - X: -4579999744
+        Y: -1189374976
+      - X: -4579999744
+        Y: -1180000000
+      - X: -4580624896
+        Y: -1180000000
+      - X: -4580624896
+        Y: -1177500032
+      - X: -4581250048
+        Y: -1176249984
+      - X: -4582499840
+        Y: -1170000000
+      - X: -4582499840
+        Y: -1160000000
+      - X: -4580624896
+        Y: -1160000000
+      - X: -4579999744
+        Y: -1159374976
+      - X: -4579999744
+        Y: -1150000000
+      - X: -4580624896
+        Y: -1150000000
+      - X: -4580624896
+        Y: -1147500032
+      - X: -4581250048
+        Y: -1146249984
+      - X: -4582499840
+        Y: -1140000000
+      - X: -4582499840
+        Y: -1130000000
+      - X: -4580624896
+        Y: -1130000000
+      - X: -4579999744
+        Y: -1129374976
+      - X: -4579999744
+        Y: -1120000000
+      - X: -4580624896
+        Y: -1120000000
+      - X: -4580624896
+        Y: -1117500032
+      - X: -4581250048
+        Y: -1116249984
+      - X: -4582499840
+        Y: -1110000000
+      - X: -4582499840
+        Y: -1100000000
+      - X: -4580624896
+        Y: -1100000000
+      - X: -4579999744
+        Y: -1099374976
+      - X: -4579999744
+        Y: -1090000000
+      - X: -4580624896
+        Y: -1090000000
+      - X: -4580624896
+        Y: -1087500032
+      - X: -4581250048
+        Y: -1086249984
+      - X: -4582499840
+        Y: -1080000000
+      - X: -4582499840
+        Y: -1070000000
+      - X: -4580624896
+        Y: -1070000000
+      - X: -4579999744
+        Y: -1069374976
+      - X: -4579999744
+        Y: -1060000000
+      - X: -4580624896
+        Y: -1060000000
+      - X: -4580624896
+        Y: -1057500032
+      - X: -4581250048
+        Y: -1056249984
+      - X: -4582499840
+        Y: -1050000000
+      - X: -4582499840
+        Y: -1040000000
+      - X: -4580624896
+        Y: -1040000000
+      - X: -4579999744
+        Y: -1039374976
+      - X: -4579999744
+        Y: -1030000000
+      - X: -4580624896
+        Y: -1030000000
+      - X: -4580624896
+        Y: -1027500032
+      - X: -4581250048
+        Y: -1026249984
+      - X: -4582499840
+        Y: -1020000000
+      - X: -4582499840
+        Y: -1010000000
+      - X: -4580624896
+        Y: -1010000000
+      - X: -4579999744
+        Y: -1009374976
+      - X: -4579999744
+        Y: -1000000000
+      - X: -4580624896
+        Y: -1000000000
+      - X: -4580624896
+        Y: -997500032
+      - X: -4581250048
+        Y: -996249984
+      - X: -4582499840
+        Y: -990000000
+      - X: -4582499840
+        Y: -980000000
+      - X: -4580624896
+        Y: -980000000
+      - X: -4579999744
+        Y: -979374976
+      - X: -4579999744
+        Y: -970000000
+      - X: -4580624896
+        Y: -970000000
+      - X: -4580624896
+        Y: -967500032
+      - X: -4581250048
+        Y: -966249984
+      - X: -4582499840
+        Y: -960000000
+      - X: -4582499840
+        Y: -950000000
+      - X: -4580624896
+        Y: -950000000
+      - X: -4579999744
+        Y: -949374976
+      - X: -4579999744
+        Y: -940000000
+      - X: -4580624896
+        Y: -940000000
+      - X: -4580624896
+        Y: -937500032
+      - X: -4581250048
+        Y: -936249984
+      - X: -4582499840
+        Y: -930000000
+      - X: -4582499840
+        Y: -920000000
+      - X: -4580624896
+        Y: -920000000
+      - X: -4579999744
+        Y: -919374976
+      - X: -4579999744
+        Y: -910000000
+      - X: -4580624896
+        Y: -910000000
+      - X: -4580624896
+        Y: -907500032
+      - X: -4581250048
+        Y: -906249984
+      - X: -4582499840
+        Y: -900000000
+      - X: -4582499840
+        Y: -870000000
+      - X: -4580624896
+        Y: -870000000
+      - X: -4579999744
+        Y: -869374976
+      - X: -4579999744
+        Y: -860000000
+      - X: -4580624896
+        Y: -860000000
+      - X: -4580624896
+        Y: -857500032
+      - X: -4581250048
+        Y: -856249984
+      - X: -4582499840
+        Y: -850000000
+      - X: -4582499840
+        Y: -840000000
+      - X: -4580624896
+        Y: -840000000
+      - X: -4579999744
+        Y: -839374976
+      - X: -4579999744
+        Y: -830000000
+      - X: -4580624896
+        Y: -830000000
+      - X: -4580624896
+        Y: -827500032
+      - X: -4581250048
+        Y: -826249984
+      - X: -4582499840
+        Y: -820000000
+      - X: -4582499840
+        Y: -810000000
+      - X: -4580624896
+        Y: -810000000
+      - X: -4579999744
+        Y: -809374976
+      - X: -4579999744
+        Y: -800000000
+      - X: -4580624896
+        Y: -800000000
+      - X: -4580624896
+        Y: -797500032
+      - X: -4581250048
+        Y: -796249984
+      - X: -4582499840
+        Y: -790000000
+      - X: -4582499840
+        Y: -780000000
+      - X: -4580624896
+        Y: -780000000
+      - X: -4579999744
+        Y: -779374976
+      - X: -4579999744
+        Y: -770000000
+      - X: -4580624896
+        Y: -770000000
+      - X: -4580624896
+        Y: -767500032
+      - X: -4581250048
+        Y: -766249984
+      - X: -4582499840
+        Y: -760000000
+      - X: -4582499840
+        Y: -750000000
+      - X: -4580624896
+        Y: -750000000
+      - X: -4579999744
+        Y: -749374976
+      - X: -4579999744
+        Y: -740000000
+      - X: -4580624896
+        Y: -740000000
+      - X: -4580624896
+        Y: -737500032
+      - X: -4581250048
+        Y: -736249984
+      - X: -4582499840
+        Y: -730000000
+      - X: -4582499840
+        Y: -720000000
+      - X: -4580624896
+        Y: -720000000
+      - X: -4579999744
+        Y: -719374976
+      - X: -4579999744
+        Y: -710000000
+      - X: -4580624896
+        Y: -710000000
+      - X: -4580624896
+        Y: -707500032
+      - X: -4581250048
+        Y: -706249984
+      - X: -4582499840
+        Y: -700000000
+      - X: -4582499840
+        Y: -690000000
+      - X: -4580624896
+        Y: -690000000
+      - X: -4579999744
+        Y: -689374976
+      - X: -4579999744
+        Y: -680000000
+      - X: -4580624896
+        Y: -680000000
+      - X: -4580624896
+        Y: -677500032
+      - X: -4581250048
+        Y: -676249984
+      - X: -4582499840
+        Y: -670000000
+      - X: -4582499840
+        Y: -660000000
+      - X: -4580624896
+        Y: -660000000
+      - X: -4579999744
+        Y: -659374976
+      - X: -4579999744
+        Y: -650000000
+      - X: -4580624896
+        Y: -650000000
+      - X: -4580624896
+        Y: -647500032
+      - X: -4581250048
+        Y: -646249984
+      - X: -4582499840
+        Y: -640000000
+      - X: -4582499840
+        Y: -630000000
+      - X: -4580624896
+        Y: -630000000
+      - X: -4579999744
+        Y: -629374976
+      - X: -4579999744
+        Y: -620000000
+      - X: -4580624896
+        Y: -620000000
+      - X: -4580624896
+        Y: -617500032
+      - X: -4581250048
+        Y: -616249984
+      - X: -4582499840
+        Y: -610000000
+      - X: -4582499840
+        Y: -600000000
+      - X: -4580624896
+        Y: -600000000
+      - X: -4579999744
+        Y: -599374976
+      - X: -4579999744
+        Y: -590000000
+      - X: -4580624896
+        Y: -590000000
+      - X: -4580624896
+        Y: -587500032
+      - X: -4581250048
+        Y: -586249984
+      - X: -4582499840
+        Y: -580000000
+      - X: -4582499840
+        Y: -570000000
+      - X: -4580624896
+        Y: -570000000
+      - X: -4579999744
+        Y: -569374976
+      - X: -4579999744
+        Y: -560000000
+      - X: -4580624896
+        Y: -560000000
+      - X: -4580624896
+        Y: -557500032
+      - X: -4581250048
+        Y: -556249984
+      - X: -4582499840
+        Y: -550000000
+      - X: -4582499840
+        Y: -540000000
+      - X: -4580624896
+        Y: -540000000
+      - X: -4579999744
+        Y: -539374976
+      - X: -4579999744
+        Y: -530000000
+      - X: -4580624896
+        Y: -530000000
+      - X: -4580624896
+        Y: -527500000
+      - X: -4581250048
+        Y: -526249984
+      - X: -4582499840
+        Y: -520000000
+      - X: -4582499840
+        Y: -510000000
+      - X: -4580624896
+        Y: -510000000
+      - X: -4579999744
+        Y: -509375008
+      - X: -4579999744
+        Y: -500000000
+      - X: -4580624896
+        Y: -500000000
+      - X: -4580624896
+        Y: -497500000
+      - X: -4581250048
+        Y: -496249984
+      - X: -4582499840
+        Y: -490000000
+      - X: -4603749888
+        Y: -490000000
+      - X: -4607499776
+        Y: -493750016
+      - X: -4607499776
+        Y: -499375008
+      - X: -4606875136
+        Y: -500000000
+      - X: -4605624832
+        Y: -500000000
+      - X: -4607499776
+        Y: -503750016
+      - X: -4607499776
+        Y: -508750016
+      - X: -4606875136
+        Y: -510000000
+      - X: -4605624832
+        Y: -510000000
+      - X: -4605624832
+        Y: -515624992
+      - X: -4603749888
+        Y: -520000000
+      - X: -4607499776
+        Y: -523750016
+      - X: -4607499776
+        Y: -529375008
+      - X: -4606875136
+        Y: -530000000
+      - X: -4605624832
+        Y: -530000000
+      - X: -4607499776
+        Y: -533750016
+      - X: -4607499776
+        Y: -538750016
+      - X: -4606875136
+        Y: -540000000
+      - X: -4605624832
+        Y: -540000000
+      - X: -4605624832
+        Y: -545625024
+      - X: -4603749888
+        Y: -550000000
+      - X: -4607499776
+        Y: -553750016
+      - X: -4607499776
+        Y: -559374976
+      - X: -4606875136
+        Y: -560000000
+      - X: -4605624832
+        Y: -560000000
+      - X: -4607499776
+        Y: -563750016
+      - X: -4607499776
+        Y: -568750016
+      - X: -4606875136
+        Y: -570000000
+      - X: -4605624832
+        Y: -570000000
+      - X: -4605624832
+        Y: -575625024
+      - X: -4603749888
+        Y: -580000000
+      - X: -4607499776
+        Y: -583750016
+      - X: -4607499776
+        Y: -589374976
+      - X: -4606875136
+        Y: -590000000
+      - X: -4605624832
+        Y: -590000000
+      - X: -4607499776
+        Y: -593750016
+      - X: -4607499776
+        Y: -598750016
+      - X: -4606875136
+        Y: -600000000
+      - X: -4605624832
+        Y: -600000000
+      - X: -4605624832
+        Y: -605625024
+      - X: -4603749888
+        Y: -610000000
+      - X: -4607499776
+        Y: -613750016
+      - X: -4607499776
+        Y: -619374976
+      - X: -4606875136
+        Y: -620000000
+      - X: -4605624832
+        Y: -620000000
+      - X: -4607499776
+        Y: -623750016
+      - X: -4607499776
+        Y: -628750016
+      - X: -4606875136
+        Y: -630000000
+      - X: -4605624832
+        Y: -630000000
+      - X: -4605624832
+        Y: -635625024
+      - X: -4603749888
+        Y: -640000000
+      - X: -4607499776
+        Y: -643750016
+      - X: -4607499776
+        Y: -649374976
+      - X: -4606875136
+        Y: -650000000
+      - X: -4605624832
+        Y: -650000000
+      - X: -4607499776
+        Y: -653750016
+      - X: -4607499776
+        Y: -658750016
+      - X: -4606875136
+        Y: -660000000
+      - X: -4605624832
+        Y: -660000000
+      - X: -4605624832
+        Y: -665625024
+      - X: -4603749888
+        Y: -670000000
+      - X: -4607499776
+        Y: -673750016
+      - X: -4607499776
+        Y: -679374976
+      - X: -4606875136
+        Y: -680000000
+      - X: -4605624832
+        Y: -680000000
+      - X: -4607499776
+        Y: -683750016
+      - X: -4607499776
+        Y: -688750016
+      - X: -4606875136
+        Y: -690000000
+      - X: -4605624832
+        Y: -690000000
+      - X: -4605624832
+        Y: -695625024
+      - X: -4603749888
+        Y: -700000000
+      - X: -4607499776
+        Y: -703750016
+      - X: -4607499776
+        Y: -709374976
+      - X: -4606875136
+        Y: -710000000
+      - X: -4605624832
+        Y: -710000000
+      - X: -4607499776
+        Y: -713750016
+      - X: -4607499776
+        Y: -718750016
+      - X: -4606875136
+        Y: -720000000
+      - X: -4605624832
+        Y: -720000000
+      - X: -4605624832
+        Y: -725625024
+      - X: -4603749888
+        Y: -730000000
+      - X: -4607499776
+        Y: -733750016
+      - X: -4607499776
+        Y: -739374976
+      - X: -4606875136
+        Y: -740000000
+      - X: -4605624832
+        Y: -740000000
+      - X: -4607499776
+        Y: -743750016
+      - X: -4607499776
+        Y: -748750016
+      - X: -4606875136
+        Y: -750000000
+      - X: -4605624832
+        Y: -750000000
+      - X: -4605624832
+        Y: -755625024
+      - X: -4603749888
+        Y: -760000000
+      - X: -4607499776
+        Y: -763750016
+      - X: -4607499776
+        Y: -769374976
+      - X: -4606875136
+        Y: -770000000
+      - X: -4605624832
+        Y: -770000000
+      - X: -4607499776
+        Y: -773750016
+      - X: -4607499776
+        Y: -778750016
+      - X: -4606875136
+        Y: -780000000
+      - X: -4605624832
+        Y: -780000000
+      - X: -4605624832
+        Y: -785625024
+      - X: -4603749888
+        Y: -790000000
+      - X: -4607499776
+        Y: -793750016
+      - X: -4607499776
+        Y: -799374976
+      - X: -4606875136
+        Y: -800000000
+      - X: -4605624832
+        Y: -800000000
+      - X: -4607499776
+        Y: -803750016
+      - X: -4607499776
+        Y: -808750016
+      - X: -4606875136
+        Y: -810000000
+      - X: -4605624832
+        Y: -810000000
+      - X: -4605624832
+        Y: -815625024
+      - X: -4603749888
+        Y: -820000000
+      - X: -4607499776
+        Y: -823750016
+      - X: -4607499776
+        Y: -829374976
+      - X: -4606875136
+        Y: -830000000
+      - X: -4605624832
+        Y: -830000000
+      - X: -4607499776
+        Y: -833750016
+      - X: -4607499776
+        Y: -838750016
+      - X: -4606875136
+        Y: -840000000
+      - X: -4605624832
+        Y: -840000000
+      - X: -4605624832
+        Y: -845625024
+      - X: -4603749888
+        Y: -850000000
+      - X: -4607499776
+        Y: -853750016
+      - X: -4607499776
+        Y: -859374976
+      - X: -4606875136
+        Y: -860000000
+      - X: -4605624832
+        Y: -860000000
+      - X: -4607499776
+        Y: -863750016
+      - X: -4607499776
+        Y: -868750016
+      - X: -4606875136
+        Y: -870000000
+      - X: -4605624832
+        Y: -870000000
+      - X: -4605624832
+        Y: -875625024
+      - X: -4603749888
+        Y: -880000000
+      - X: -4605624832
+        Y: -880000000
+      - X: -4605624832
+        Y: -885625024
+      - X: -4603749888
+        Y: -890000000
+      - X: -4605624832
+        Y: -890000000
+      - X: -4605624832
+        Y: -895625024
+      - X: -4603749888
+        Y: -900000000
+      - X: -4607499776
+        Y: -903750016
+      - X: -4607499776
+        Y: -909374976
+      - X: -4606875136
+        Y: -910000000
+      - X: -4605624832
+        Y: -910000000
+      - X: -4607499776
+        Y: -913750016
+      - X: -4607499776
+        Y: -918750016
+      - X: -4606875136
+        Y: -920000000
+      - X: -4605624832
+        Y: -920000000
+      - X: -4605624832
+        Y: -925625024
+      - X: -4603749888
+        Y: -930000000
+      - X: -4607499776
+        Y: -933750016
+      - X: -4607499776
+        Y: -939374976
+      - X: -4606875136
+        Y: -940000000
+      - X: -4605624832
+        Y: -940000000
+      - X: -4607499776
+        Y: -943750016
+      - X: -4607499776
+        Y: -948750016
+      - X: -4606875136
+        Y: -950000000
+      - X: -4605624832
+        Y: -950000000
+      - X: -4605624832
+        Y: -955625024
+      - X: -4603749888
+        Y: -960000000
+      - X: -4607499776
+        Y: -963750016
+      - X: -4607499776
+        Y: -969374976
+      - X: -4606875136
+        Y: -970000000
+      - X: -4605624832
+        Y: -970000000
+      - X: -4607499776
+        Y: -973750016
+      - X: -4607499776
+        Y: -978750016
+      - X: -4606875136
+        Y: -980000000
+      - X: -4605624832
+        Y: -980000000
+      - X: -4605624832
+        Y: -985625024
+      - X: -4603749888
+        Y: -990000000
+      - X: -4607499776
+        Y: -993750016
+      - X: -4607499776
+        Y: -999374976
+      - X: -4606875136
+        Y: -1000000000
+      - X: -4605624832
+        Y: -1000000000
+      - X: -4607499776
+        Y: -1003750016
+      - X: -4607499776
+        Y: -1008750016
+      - X: -4606875136
+        Y: -1010000000
+      - X: -4605624832
+        Y: -1010000000
+      - X: -4605624832
+        Y: -1015625024
+      - X: -4603749888
+        Y: -1020000000
+      - X: -4607499776
+        Y: -1023750016
+      - X: -4607499776
+        Y: -1029374976
+      - X: -4606875136
+        Y: -1030000000
+      - X: -4605624832
+        Y: -1030000000
+      - X: -4607499776
+        Y: -1033750016
+      - X: -4607499776
+        Y: -1038750016
+      - X: -4606875136
+        Y: -1040000000
+      - X: -4605624832
+        Y: -1040000000
+      - X: -4605624832
+        Y: -1045625024
+      - X: -4603749888
+        Y: -1050000000
+      - X: -4607499776
+        Y: -1053750016
+      - X: -4607499776
+        Y: -1059374976
+      - X: -4606875136
+        Y: -1060000000
+      - X: -4605624832
+        Y: -1060000000
+      - X: -4607499776
+        Y: -1063750016
+      - X: -4607499776
+        Y: -1068750016
+      - X: -4606875136
+        Y: -1070000000
+      - X: -4605624832
+        Y: -1070000000
+      - X: -4605624832
+        Y: -1075624960
+      - X: -4603749888
+        Y: -1080000000
+      - X: -4607499776
+        Y: -1083750016
+      - X: -4607499776
+        Y: -1089374976
+      - X: -4606875136
+        Y: -1090000000
+      - X: -4605624832
+        Y: -1090000000
+      - X: -4607499776
+        Y: -1093750016
+      - X: -4607499776
+        Y: -1098749952
+      - X: -4606875136
+        Y: -1100000000
+      - X: -4605624832
+        Y: -1100000000
+      - X: -4605624832
+        Y: -1105624960
+      - X: -4603749888
+        Y: -1110000000
+      - X: -4607499776
+        Y: -1113750016
+      - X: -4607499776
+        Y: -1119374976
+      - X: -4606875136
+        Y: -1120000000
+      - X: -4605624832
+        Y: -1120000000
+      - X: -4607499776
+        Y: -1123750016
+      - X: -4607499776
+        Y: -1128749952
+      - X: -4606875136
+        Y: -1130000000
+      - X: -4605624832
+        Y: -1130000000
+      - X: -4605624832
+        Y: -1135624960
+      - X: -4603749888
+        Y: -1140000000
+      - X: -4607499776
+        Y: -1143750016
+      - X: -4607499776
+        Y: -1149374976
+      - X: -4606875136
+        Y: -1150000000
+      - X: -4605624832
+        Y: -1150000000
+      - X: -4607499776
+        Y: -1153750016
+      - X: -4607499776
+        Y: -1158749952
+      - X: -4606875136
+        Y: -1160000000
+      - X: -4605624832
+        Y: -1160000000
+      - X: -4605624832
+        Y: -1165624960
+      - X: -4603749888
+        Y: -1170000000
+      - X: -4607499776
+        Y: -1173750016
+      - X: -4607499776
+        Y: -1179374976
+      - X: -4606875136
+        Y: -1180000000
+      - X: -4605624832
+        Y: -1180000000
+      - X: -4607499776
+        Y: -1183750016
+      - X: -4607499776
+        Y: -1188749952
+      - X: -4606875136
+        Y: -1190000000
+      - X: -4605624832
+        Y: -1190000000
+      - X: -4605624832
+        Y: -1195624960
+      - X: -4603749888
+        Y: -1200000000
+      - X: -4607499776
+        Y: -1203750016
+      - X: -4607499776
+        Y: -1209374976
+      - X: -4606875136
+        Y: -1210000000
+      - X: -4605624832
+        Y: -1210000000
+      - X: -4607499776
+        Y: -1213750016
+      - X: -4607499776
+        Y: -1218749952
+      - X: -4606875136
+        Y: -1220000000
+      - X: -4605624832
+        Y: -1220000000
+      - X: -4605624832
+        Y: -1225624960
+      - X: -4603749888
+        Y: -1230000000
+      - X: -4607499776
+        Y: -1233750016
+      - X: -4607499776
+        Y: -1239374976
+      - X: -4606875136
+        Y: -1240000000
+      - X: -4605624832
+        Y: -1240000000
+      - X: -4607499776
+        Y: -1243750016
+      - X: -4607499776
+        Y: -1248749952
+      - X: -4606875136
+        Y: -1250000000
+      - X: -4605624832
+        Y: -1250000000
+      - X: -4605624832
+        Y: -1255624960
+      - X: -4603749888
+        Y: -1260000000
+      - X: -4607499776
+        Y: -1263750016
+      - X: -4607499776
+        Y: -1269374976
+      - X: -4606875136
+        Y: -1270000000
+      - X: -4605624832
+        Y: -1270000000
+      - X: -4607499776
+        Y: -1273750016
+      - X: -4607499776
+        Y: -1278749952
+      - X: -4606875136
+        Y: -1280000000
+      - X: -4605624832
+        Y: -1280000000
+      - X: -4605624832
+        Y: -1285624960
+      - X: -4603749888
+        Y: -1290000000
+      - X: -4607499776
+        Y: -1293750016
+      - X: -4607499776
+        Y: -1299374976
+      - X: -4606875136
+        Y: -1300000000
+      - X: -4605624832
+        Y: -1300000000
+      - X: -4607499776
+        Y: -1303750016
+      - X: -4607499776
+        Y: -1308749952
+      - X: -4606875136
+        Y: -1310000000
+      - X: -4605624832
+        Y: -1310000000
+      - X: -4605624832
+        Y: -1315624960
+      - X: -4603749888
+        Y: -1320000000
+      - X: -4607499776
+        Y: -1323750016
+      - X: -4607499776
+        Y: -1329374976
+      - X: -4606875136
+        Y: -1330000000
+      - X: -4605624832
+        Y: -1330000000
+      - X: -4607499776
+        Y: -1333750016
+      - X: -4607499776
+        Y: -1338749952
+      - X: -4606875136
+        Y: -1340000000
+      - X: -4605624832
+        Y: -1340000000
+      - X: -4605624832
+        Y: -1345624960
+      - X: -4603749888
+        Y: -1350000000
+      - X: -4607499776
+        Y: -1353750016
+      - X: -4607499776
+        Y: -1359374976
+      - X: -4606875136
+        Y: -1360000000
+      - X: -4605624832
+        Y: -1360000000
+      - X: -4607499776
+        Y: -1363750016
+      - X: -4607499776
+        Y: -1368749952
+      - X: -4606875136
+        Y: -1370000000
+      - X: -4605624832
+        Y: -1370000000
+      - X: -4605624832
+        Y: -1375624960
+      - X: -4603749888
+        Y: -1380000000
+      - X: -4607499776
+        Y: -1383750016
+      - X: -4607499776
+        Y: -1389374976
+      - X: -4606875136
+        Y: -1390000000
+      - X: -4605624832
+        Y: -1390000000
+      - X: -4607499776
+        Y: -1393750016
+      - X: -4607499776
+        Y: -1398749952
+      - X: -4606875136
+        Y: -1400000000
+      - X: -4605624832
+        Y: -1400000000
+      - X: -4605624832
+        Y: -1405624960
+      - X: -4603749888
+        Y: -1410000000
+      - X: -4605624832
+        Y: -1410000000
+      - X: -4605624832
+        Y: -1415624960
+      - X: -4603749888
+        Y: -1420000000
+      - X: -4607499776
+        Y: -1423750016
+      - X: -4607499776
+        Y: -1429374976
+      - X: -4606875136
+        Y: -1430000000
+      - X: -4605624832
+        Y: -1430000000
+      - X: -4607499776
+        Y: -1433750016
+      - X: -4607499776
+        Y: -1438749952
+      - X: -4606875136
+        Y: -1440000000
+      - X: -4605624832
+        Y: -1440000000
+      - X: -4605624832
+        Y: -1445624960
+      - X: -4603749888
+        Y: -1450000000
+      - X: -4607499776
+        Y: -1453750016
+      - X: -4607499776
+        Y: -1459374976
+      - X: -4606875136
+        Y: -1460000000
+      - X: -4605624832
+        Y: -1460000000
+      - X: -4607499776
+        Y: -1463750016
+      - X: -4607499776
+        Y: -1468749952
+      - X: -4606875136
+        Y: -1470000000
+      - X: -4605624832
+        Y: -1470000000
+      - X: -4605624832
+        Y: -1475624960
+      - X: -4603749888
+        Y: -1480000000
+      - X: -4607499776
+        Y: -1483750016
+      - X: -4607499776
+        Y: -1489374976
+      - X: -4606875136
+        Y: -1490000000
+      - X: -4605624832
+        Y: -1490000000
+      - X: -4607499776
+        Y: -1493750016
+      - X: -4607499776
+        Y: -1498749952
+      - X: -4606875136
+        Y: -1500000000
+      - X: -4605624832
+        Y: -1500000000
+      - X: -4605624832
+        Y: -1505624960
+      - X: -4603749888
+        Y: -1510000000
+      - X: -4607499776
+        Y: -1513750016
+      - X: -4607499776
+        Y: -1519374976
+      - X: -4606875136
+        Y: -1520000000
+      - X: -4605624832
+        Y: -1520000000
+      - X: -4607499776
+        Y: -1523750016
+      - X: -4607499776
+        Y: -1528749952
+      - X: -4606875136
+        Y: -1530000000
+      - X: -4605624832
+        Y: -1530000000
+      - X: -4605624832
+        Y: -1535624960
+      - X: -4603749888
+        Y: -1540000000
+      - X: -4605624832
+        Y: -1540000000
+      - X: -4605624832
+        Y: -1545624960
+      - X: -4603749888
+        Y: -1550000000
+      - X: -4607499776
+        Y: -1553750016
+      - X: -4607499776
+        Y: -1559374976
+      - X: -4606875136
+        Y: -1560000000
+      - X: -4605624832
+        Y: -1560000000
+      - X: -4607499776
+        Y: -1563750016
+      - X: -4607499776
+        Y: -1568749952
+      - X: -4606875136
+        Y: -1570000000
+      - X: -4605624832
+        Y: -1570000000
+      - X: -4605624832
+        Y: -1575624960
+      - X: -4603749888
+        Y: -1580000000
+      - X: -4607499776
+        Y: -1583750016
+      - X: -4607499776
+        Y: -1589374976
+      - X: -4606875136
+        Y: -1590000000
+      - X: -4605624832
+        Y: -1590000000
+      - X: -4607499776
+        Y: -1593750016
+      - X: -4607499776
+        Y: -1598749952
+      - X: -4606875136
+        Y: -1600000000
+      - X: -4605624832
+        Y: -1600000000
+      - X: -4605624832
+        Y: -1605624960
+      - X: -4603749888
+        Y: -1610000000
+      - X: -4607499776
+        Y: -1613750016
+      - X: -4607499776
+        Y: -1619374976
+      - X: -4606875136
+        Y: -1620000000
+      - X: -4605624832
+        Y: -1620000000
+      - X: -4607499776
+        Y: -1623750016
+      - X: -4607499776
+        Y: -1628749952
+      - X: -4606875136
+        Y: -1630000000
+      - X: -4605624832
+        Y: -1630000000
+      - X: -4605624832
+        Y: -1635624960
+      - X: -4603749888
+        Y: -1640000000
+      - X: -4607499776
+        Y: -1643750016
+      - X: -4607499776
+        Y: -1649374976
+      - X: -4606875136
+        Y: -1650000000
+      - X: -4605624832
+        Y: -1650000000
+      - X: -4607499776
+        Y: -1653750016
+      - X: -4607499776
+        Y: -1658749952
+      - X: -4606875136
+        Y: -1660000000
+      - X: -4605624832
+        Y: -1660000000
+      - X: -4605624832
+        Y: -1665624960
+      - X: -4603749888
+        Y: -1670000000
+      - X: -4607499776
+        Y: -1673750016
+      - X: -4607499776
+        Y: -1679374976
+      - X: -4606875136
+        Y: -1680000000
+      - X: -4605624832
+        Y: -1680000000
+      - X: -4607499776
+        Y: -1683750016
+      - X: -4607499776
+        Y: -1688749952
+      - X: -4606875136
+        Y: -1690000000
+      - X: -4605624832
+        Y: -1690000000
+      - X: -4605624832
+        Y: -1695624960
+      - X: -4603749888
+        Y: -1700000000
+      - X: -4609375232
+        Y: -1700000000
+      - X: -4609375232
+        Y: -1846249984
+      - X: -4605624832
+        Y: -1850000000
+      - X: -4582499840
+        Y: -1850000000
+    - - X: 120000000
+        Y: -1198125056
+      - X: 120000000
+        Y: -1197500032
+      - X: 121250000
+        Y: -1197500032
+      - X: 122500000
+        Y: -1196875008
+      - X: 130000000
+        Y: -1195624960
+      - X: 130000000
+        Y: -1198125056
+      - X: 131875000
+        Y: -1200000000
+      - X: 140000000
+        Y: -1200000000
+      - X: 140000000
+        Y: -1180000000
+      - X: 139375008
+        Y: -1180000000
+      - X: 139375008
+        Y: -1170000000
+      - X: 140000000
+        Y: -1164999936
+      - X: 140000000
+        Y: -1140625024
+      - X: 137500000
+        Y: -1140000000
+      - X: 122500000
+        Y: -1140000000
+      - X: 122500000
+        Y: -1134375040
+      - X: 121250000
+        Y: -1133124992
+      - X: 120000000
+        Y: -1133124992
+      - X: 120000000
+        Y: -1130000000
+      - X: 110625000
+        Y: -1130000000
+      - X: 110625000
+        Y: -1200000000
+      - X: 118750000
+        Y: -1200000000
+    - - X: 2110000000
+        Y: -1497500032
+      - X: 2110000000
+        Y: -1160000000
+      - X: 2090000000
+        Y: -1160000000
+      - X: 2090000000
+        Y: -1446875008
+      - X: 2087500032
+        Y: -1445624960
+      - X: 2080000000
+        Y: -1445624960
+      - X: 2080000000
+        Y: -1450000000
+      - X: 2079374976
+        Y: -1450000000
+      - X: 2079374976
+        Y: -1445624960
+      - X: 2070625024
+        Y: -1445624960
+      - X: 2070000000
+        Y: -1446249984
+      - X: 2070000000
+        Y: -1447500032
+      - X: 2060000000
+        Y: -1447500032
+      - X: 2060000000
+        Y: -1446875008
+      - X: 2057500032
+        Y: -1445624960
+      - X: 2050000000
+        Y: -1445624960
+      - X: 2050000000
+        Y: -1450000000
+      - X: 2049374976
+        Y: -1450000000
+      - X: 2049374976
+        Y: -1445624960
+      - X: 2040625024
+        Y: -1445624960
+      - X: 2040000000
+        Y: -1446249984
+      - X: 2040000000
+        Y: -1450000000
+      - X: 2039374976
+        Y: -1450000000
+      - X: 2039374976
+        Y: -1445624960
+      - X: 2030625024
+        Y: -1445624960
+      - X: 2030000000
+        Y: -1446249984
+      - X: 2030000000
+        Y: -1446875008
+      - X: 2027500032
+        Y: -1445624960
+      - X: 2020000000
+        Y: -1445624960
+      - X: 2020000000
+        Y: -1450000000
+      - X: 2019374976
+        Y: -1450000000
+      - X: 2019374976
+        Y: -1445624960
+      - X: 2010625024
+        Y: -1445624960
+      - X: 2010000000
+        Y: -1446249984
+      - X: 2010000000
+        Y: -1447500032
+      - X: 2000000000
+        Y: -1447500032
+      - X: 2000000000
+        Y: -1446875008
+      - X: 1997500032
+        Y: -1445624960
+      - X: 1990000000
+        Y: -1445624960
+      - X: 1990000000
+        Y: -1450000000
+      - X: 1989374976
+        Y: -1450000000
+      - X: 1989374976
+        Y: -1445624960
+      - X: 1980625024
+        Y: -1445624960
+      - X: 1980000000
+        Y: -1446249984
+      - X: 1980000000
+        Y: -1446875008
+      - X: 1977500032
+        Y: -1445624960
+      - X: 1970000000
+        Y: -1445624960
+      - X: 1970000000
+        Y: -1450000000
+      - X: 1969374976
+        Y: -1450000000
+      - X: 1969374976
+        Y: -1445624960
+      - X: 1960625024
+        Y: -1445624960
+      - X: 1960000000
+        Y: -1446249984
+      - X: 1960000000
+        Y: -1447500032
+      - X: 1950000000
+        Y: -1447500032
+      - X: 1950000000
+        Y: -1446875008
+      - X: 1947500032
+        Y: -1445624960
+      - X: 1940000000
+        Y: -1445624960
+      - X: 1940000000
+        Y: -1450000000
+      - X: 1939374976
+        Y: -1450000000
+      - X: 1939374976
+        Y: -1445624960
+      - X: 1930625024
+        Y: -1445624960
+      - X: 1930000000
+        Y: -1446249984
+      - X: 1930000000
+        Y: -1446875008
+      - X: 1927500032
+        Y: -1445624960
+      - X: 1920000000
+        Y: -1445624960
+      - X: 1920000000
+        Y: -1450000000
+      - X: 1919374976
+        Y: -1450000000
+      - X: 1919374976
+        Y: -1445624960
+      - X: 1910625024
+        Y: -1445624960
+      - X: 1910000000
+        Y: -1446249984
+      - X: 1910000000
+        Y: -1447500032
+      - X: 1900000000
+        Y: -1447500032
+      - X: 1900000000
+        Y: -1446875008
+      - X: 1897500032
+        Y: -1445624960
+      - X: 1890000000
+        Y: -1445624960
+      - X: 1890000000
+        Y: -1450000000
+      - X: 1889374976
+        Y: -1450000000
+      - X: 1889374976
+        Y: -1445624960
+      - X: 1880625024
+        Y: -1445624960
+      - X: 1880000000
+        Y: -1446249984
+      - X: 1880000000
+        Y: -1446875008
+      - X: 1877500032
+        Y: -1445624960
+      - X: 1870000000
+        Y: -1445624960
+      - X: 1870000000
+        Y: -1450000000
+      - X: 1869374976
+        Y: -1450000000
+      - X: 1869374976
+        Y: -1445624960
+      - X: 1860625024
+        Y: -1445624960
+      - X: 1860000000
+        Y: -1446249984
+      - X: 1860000000
+        Y: -1447500032
+      - X: 1850000000
+        Y: -1447500032
+      - X: 1850000000
+        Y: -1446875008
+      - X: 1847500032
+        Y: -1445624960
+      - X: 1840000000
+        Y: -1445624960
+      - X: 1840000000
+        Y: -1450000000
+      - X: 1839374976
+        Y: -1450000000
+      - X: 1839374976
+        Y: -1445624960
+      - X: 1830625024
+        Y: -1445624960
+      - X: 1830000000
+        Y: -1446249984
+      - X: 1830000000
+        Y: -1446875008
+      - X: 1827500032
+        Y: -1445624960
+      - X: 1820000000
+        Y: -1445624960
+      - X: 1820000000
+        Y: -1450000000
+      - X: 1819374976
+        Y: -1450000000
+      - X: 1819374976
+        Y: -1445624960
+      - X: 1810625024
+        Y: -1445624960
+      - X: 1810000000
+        Y: -1446249984
+      - X: 1810000000
+        Y: -1447500032
+      - X: 1800000000
+        Y: -1447500032
+      - X: 1800000000
+        Y: -1446875008
+      - X: 1797500032
+        Y: -1445624960
+      - X: 1790000000
+        Y: -1445624960
+      - X: 1790000000
+        Y: -1450000000
+      - X: 1789374976
+        Y: -1450000000
+      - X: 1789374976
+        Y: -1445624960
+      - X: 1780625024
+        Y: -1445624960
+      - X: 1780000000
+        Y: -1446249984
+      - X: 1780000000
+        Y: -1446875008
+      - X: 1777500032
+        Y: -1445624960
+      - X: 1770000000
+        Y: -1445624960
+      - X: 1770000000
+        Y: -1450000000
+      - X: 1769374976
+        Y: -1450000000
+      - X: 1769374976
+        Y: -1445624960
+      - X: 1760625024
+        Y: -1445624960
+      - X: 1760000000
+        Y: -1446249984
+      - X: 1760000000
+        Y: -1447500032
+      - X: 1750000000
+        Y: -1447500032
+      - X: 1750000000
+        Y: -1446875008
+      - X: 1747500032
+        Y: -1445624960
+      - X: 1740000000
+        Y: -1445624960
+      - X: 1740000000
+        Y: -1450000000
+      - X: 1739374976
+        Y: -1450000000
+      - X: 1739374976
+        Y: -1445624960
+      - X: 1730625024
+        Y: -1445624960
+      - X: 1730000000
+        Y: -1446249984
+      - X: 1730000000
+        Y: -1446875008
+      - X: 1727500032
+        Y: -1445624960
+      - X: 1720000000
+        Y: -1445624960
+      - X: 1720000000
+        Y: -1450000000
+      - X: 1719374976
+        Y: -1450000000
+      - X: 1719374976
+        Y: -1445624960
+      - X: 1710625024
+        Y: -1445624960
+      - X: 1710000000
+        Y: -1446249984
+      - X: 1710000000
+        Y: -1447500032
+      - X: 1700000000
+        Y: -1447500032
+      - X: 1700000000
+        Y: -1446875008
+      - X: 1697500032
+        Y: -1445624960
+      - X: 1690000000
+        Y: -1445624960
+      - X: 1690000000
+        Y: -1450000000
+      - X: 1689374976
+        Y: -1450000000
+      - X: 1689374976
+        Y: -1445624960
+      - X: 1680625024
+        Y: -1445624960
+      - X: 1680000000
+        Y: -1446249984
+      - X: 1680000000
+        Y: -1446875008
+      - X: 1677500032
+        Y: -1445624960
+      - X: 1670000000
+        Y: -1445624960
+      - X: 1670000000
+        Y: -1450000000
+      - X: 1669374976
+        Y: -1450000000
+      - X: 1669374976
+        Y: -1445624960
+      - X: 1660625024
+        Y: -1445624960
+      - X: 1660000000
+        Y: -1446249984
+      - X: 1660000000
+        Y: -1447500032
+      - X: 1650000000
+        Y: -1447500032
+      - X: 1650000000
+        Y: -1446875008
+      - X: 1647500032
+        Y: -1445624960
+      - X: 1640000000
+        Y: -1445624960
+      - X: 1640000000
+        Y: -1450000000
+      - X: 1639374976
+        Y: -1450000000
+      - X: 1639374976
+        Y: -1445624960
+      - X: 1630625024
+        Y: -1445624960
+      - X: 1630000000
+        Y: -1446249984
+      - X: 1630000000
+        Y: -1446875008
+      - X: 1627500032
+        Y: -1445624960
+      - X: 1620000000
+        Y: -1445624960
+      - X: 1620000000
+        Y: -1450000000
+      - X: 1619374976
+        Y: -1450000000
+      - X: 1619374976
+        Y: -1445624960
+      - X: 1610625024
+        Y: -1445624960
+      - X: 1610000000
+        Y: -1446249984
+      - X: 1610000000
+        Y: -1447500032
+      - X: 1600000000
+        Y: -1447500032
+      - X: 1600000000
+        Y: -1446875008
+      - X: 1597500032
+        Y: -1445624960
+      - X: 1590000000
+        Y: -1445624960
+      - X: 1590000000
+        Y: -1450000000
+      - X: 1589374976
+        Y: -1450000000
+      - X: 1589374976
+        Y: -1445624960
+      - X: 1580625024
+        Y: -1445624960
+      - X: 1580000000
+        Y: -1446249984
+      - X: 1580000000
+        Y: -1446875008
+      - X: 1577500032
+        Y: -1445624960
+      - X: 1570000000
+        Y: -1445624960
+      - X: 1570000000
+        Y: -1450000000
+      - X: 1569374976
+        Y: -1450000000
+      - X: 1569374976
+        Y: -1445624960
+      - X: 1560625024
+        Y: -1445624960
+      - X: 1560000000
+        Y: -1446249984
+      - X: 1560000000
+        Y: -1447500032
+      - X: 1550000000
+        Y: -1447500032
+      - X: 1550000000
+        Y: -1446875008
+      - X: 1547500032
+        Y: -1445624960
+      - X: 1540000000
+        Y: -1445624960
+      - X: 1540000000
+        Y: -1450000000
+      - X: 1539374976
+        Y: -1450000000
+      - X: 1539374976
+        Y: -1445624960
+      - X: 1530625024
+        Y: -1445624960
+      - X: 1530000000
+        Y: -1446249984
+      - X: 1530000000
+        Y: -1446875008
+      - X: 1527500032
+        Y: -1445624960
+      - X: 1520000000
+        Y: -1445624960
+      - X: 1520000000
+        Y: -1450000000
+      - X: 1519374976
+        Y: -1450000000
+      - X: 1519374976
+        Y: -1445624960
+      - X: 1510625024
+        Y: -1445624960
+      - X: 1510000000
+        Y: -1446249984
+      - X: 1510000000
+        Y: -1447500032
+      - X: 1500000000
+        Y: -1447500032
+      - X: 1500000000
+        Y: -1446875008
+      - X: 1497500032
+        Y: -1445624960
+      - X: 1490000000
+        Y: -1445624960
+      - X: 1490000000
+        Y: -1450000000
+      - X: 1489374976
+        Y: -1450000000
+      - X: 1489374976
+        Y: -1445624960
+      - X: 1480625024
+        Y: -1445624960
+      - X: 1480000000
+        Y: -1446249984
+      - X: 1480000000
+        Y: -1446875008
+      - X: 1477500032
+        Y: -1445624960
+      - X: 1470000000
+        Y: -1445624960
+      - X: 1470000000
+        Y: -1450000000
+      - X: 1469374976
+        Y: -1450000000
+      - X: 1469374976
+        Y: -1445624960
+      - X: 1460625024
+        Y: -1445624960
+      - X: 1460000000
+        Y: -1446249984
+      - X: 1460000000
+        Y: -1447500032
+      - X: 1450000000
+        Y: -1447500032
+      - X: 1450000000
+        Y: -1446875008
+      - X: 1447500032
+        Y: -1445624960
+      - X: 1440000000
+        Y: -1445624960
+      - X: 1440000000
+        Y: -1450000000
+      - X: 1439374976
+        Y: -1450000000
+      - X: 1439374976
+        Y: -1445624960
+      - X: 1430625024
+        Y: -1445624960
+      - X: 1430000000
+        Y: -1446249984
+      - X: 1430000000
+        Y: -1446875008
+      - X: 1427500032
+        Y: -1445624960
+      - X: 1420000000
+        Y: -1445624960
+      - X: 1420000000
+        Y: -1450000000
+      - X: 1419374976
+        Y: -1450000000
+      - X: 1419374976
+        Y: -1445624960
+      - X: 1410625024
+        Y: -1445624960
+      - X: 1410000000
+        Y: -1446249984
+      - X: 1410000000
+        Y: -1447500032
+      - X: 1400000000
+        Y: -1447500032
+      - X: 1400000000
+        Y: -1446875008
+      - X: 1397500032
+        Y: -1445624960
+      - X: 1390000000
+        Y: -1445624960
+      - X: 1390000000
+        Y: -1450000000
+      - X: 1389374976
+        Y: -1450000000
+      - X: 1389374976
+        Y: -1445624960
+      - X: 1380625024
+        Y: -1445624960
+      - X: 1380000000
+        Y: -1446249984
+      - X: 1380000000
+        Y: -1446875008
+      - X: 1377500032
+        Y: -1445624960
+      - X: 1370000000
+        Y: -1445624960
+      - X: 1370000000
+        Y: -1450000000
+      - X: 1369374976
+        Y: -1450000000
+      - X: 1369374976
+        Y: -1445624960
+      - X: 1360625024
+        Y: -1445624960
+      - X: 1360000000
+        Y: -1446249984
+      - X: 1360000000
+        Y: -1447500032
+      - X: 1350000000
+        Y: -1447500032
+      - X: 1350000000
+        Y: -1446875008
+      - X: 1347500032
+        Y: -1445624960
+      - X: 1340000000
+        Y: -1445624960
+      - X: 1340000000
+        Y: -1450000000
+      - X: 1339374976
+        Y: -1450000000
+      - X: 1339374976
+        Y: -1445624960
+      - X: 1330625024
+        Y: -1445624960
+      - X: 1330000000
+        Y: -1446249984
+      - X: 1330000000
+        Y: -1446875008
+      - X: 1327500032
+        Y: -1445624960
+      - X: 1320000000
+        Y: -1445624960
+      - X: 1320000000
+        Y: -1450000000
+      - X: 1319374976
+        Y: -1450000000
+      - X: 1319374976
+        Y: -1445624960
+      - X: 1310625024
+        Y: -1445624960
+      - X: 1310000000
+        Y: -1446249984
+      - X: 1310000000
+        Y: -1447500032
+      - X: 1300000000
+        Y: -1447500032
+      - X: 1300000000
+        Y: -1446875008
+      - X: 1297500032
+        Y: -1445624960
+      - X: 1290000000
+        Y: -1445624960
+      - X: 1290000000
+        Y: -1450000000
+      - X: 1289374976
+        Y: -1450000000
+      - X: 1289374976
+        Y: -1445624960
+      - X: 1280625024
+        Y: -1445624960
+      - X: 1280000000
+        Y: -1446249984
+      - X: 1280000000
+        Y: -1446875008
+      - X: 1277500032
+        Y: -1445624960
+      - X: 1270000000
+        Y: -1445624960
+      - X: 1270000000
+        Y: -1450000000
+      - X: 1269374976
+        Y: -1450000000
+      - X: 1269374976
+        Y: -1445624960
+      - X: 1260625024
+        Y: -1445624960
+      - X: 1260000000
+        Y: -1446249984
+      - X: 1260000000
+        Y: -1447500032
+      - X: 1250000000
+        Y: -1447500032
+      - X: 1250000000
+        Y: -1446875008
+      - X: 1247500032
+        Y: -1445624960
+      - X: 1240000000
+        Y: -1445624960
+      - X: 1240000000
+        Y: -1450000000
+      - X: 1239374976
+        Y: -1450000000
+      - X: 1239374976
+        Y: -1445624960
+      - X: 1230625024
+        Y: -1445624960
+      - X: 1230000000
+        Y: -1446249984
+      - X: 1230000000
+        Y: -1446875008
+      - X: 1227500032
+        Y: -1445624960
+      - X: 1220000000
+        Y: -1445624960
+      - X: 1220000000
+        Y: -1450000000
+      - X: 1219374976
+        Y: -1450000000
+      - X: 1219374976
+        Y: -1445624960
+      - X: 1210625024
+        Y: -1445624960
+      - X: 1210000000
+        Y: -1446249984
+      - X: 1210000000
+        Y: -1447500032
+      - X: 1200000000
+        Y: -1447500032
+      - X: 1200000000
+        Y: -1446875008
+      - X: 1197500032
+        Y: -1445624960
+      - X: 1190000000
+        Y: -1445624960
+      - X: 1190000000
+        Y: -1450000000
+      - X: 1189374976
+        Y: -1450000000
+      - X: 1189374976
+        Y: -1445624960
+      - X: 1180625024
+        Y: -1445624960
+      - X: 1180000000
+        Y: -1446249984
+      - X: 1180000000
+        Y: -1446875008
+      - X: 1177500032
+        Y: -1445624960
+      - X: 1170000000
+        Y: -1445624960
+      - X: 1170000000
+        Y: -1450000000
+      - X: 1169374976
+        Y: -1450000000
+      - X: 1169374976
+        Y: -1445624960
+      - X: 1160625024
+        Y: -1445624960
+      - X: 1160000000
+        Y: -1446249984
+      - X: 1160000000
+        Y: -1447500032
+      - X: 1150000000
+        Y: -1447500032
+      - X: 1150000000
+        Y: -1446875008
+      - X: 1147500032
+        Y: -1445624960
+      - X: 1140000000
+        Y: -1445624960
+      - X: 1140000000
+        Y: -1450000000
+      - X: 1139374976
+        Y: -1450000000
+      - X: 1139374976
+        Y: -1445624960
+      - X: 1130625024
+        Y: -1445624960
+      - X: 1130000000
+        Y: -1446249984
+      - X: 1130000000
+        Y: -1446875008
+      - X: 1127500032
+        Y: -1445624960
+      - X: 1120000000
+        Y: -1445624960
+      - X: 1120000000
+        Y: -1450000000
+      - X: 1119374976
+        Y: -1450000000
+      - X: 1119374976
+        Y: -1445624960
+      - X: 1110625024
+        Y: -1445624960
+      - X: 1110000000
+        Y: -1446249984
+      - X: 1110000000
+        Y: -1447500032
+      - X: 1100000000
+        Y: -1447500032
+      - X: 1100000000
+        Y: -1446875008
+      - X: 1097500032
+        Y: -1445624960
+      - X: 1090000000
+        Y: -1445624960
+      - X: 1090000000
+        Y: -1450000000
+      - X: 1089374976
+        Y: -1450000000
+      - X: 1089374976
+        Y: -1445624960
+      - X: 1080625024
+        Y: -1445624960
+      - X: 1080000000
+        Y: -1446249984
+      - X: 1080000000
+        Y: -1446875008
+      - X: 1077500032
+        Y: -1445624960
+      - X: 1070000000
+        Y: -1445624960
+      - X: 1070000000
+        Y: -1450000000
+      - X: 1069374976
+        Y: -1450000000
+      - X: 1069374976
+        Y: -1445624960
+      - X: 1060625024
+        Y: -1445624960
+      - X: 1060000000
+        Y: -1446249984
+      - X: 1060000000
+        Y: -1447500032
+      - X: 1050000000
+        Y: -1447500032
+      - X: 1050000000
+        Y: -1446875008
+      - X: 1047500032
+        Y: -1445624960
+      - X: 1040000000
+        Y: -1445624960
+      - X: 1040000000
+        Y: -1450000000
+      - X: 1039374976
+        Y: -1450000000
+      - X: 1039374976
+        Y: -1445624960
+      - X: 1030625024
+        Y: -1445624960
+      - X: 1030000000
+        Y: -1446249984
+      - X: 1030000000
+        Y: -1446875008
+      - X: 1027500032
+        Y: -1445624960
+      - X: 1020000000
+        Y: -1445624960
+      - X: 1020000000
+        Y: -1450000000
+      - X: 1019374976
+        Y: -1450000000
+      - X: 1019374976
+        Y: -1445624960
+      - X: 1010625024
+        Y: -1445624960
+      - X: 1010000000
+        Y: -1446249984
+      - X: 1010000000
+        Y: -1447500032
+      - X: 1000000000
+        Y: -1447500032
+      - X: 1000000000
+        Y: -1446875008
+      - X: 997500032
+        Y: -1445624960
+      - X: 990000000
+        Y: -1445624960
+      - X: 990000000
+        Y: -1450000000
+      - X: 989374976
+        Y: -1450000000
+      - X: 989374976
+        Y: -1445624960
+      - X: 980625024
+        Y: -1445624960
+      - X: 980000000
+        Y: -1446249984
+      - X: 980000000
+        Y: -1446875008
+      - X: 977500032
+        Y: -1445624960
+      - X: 970000000
+        Y: -1445624960
+      - X: 970000000
+        Y: -1450000000
+      - X: 969374976
+        Y: -1450000000
+      - X: 969374976
+        Y: -1445624960
+      - X: 960625024
+        Y: -1445624960
+      - X: 960000000
+        Y: -1446249984
+      - X: 960000000
+        Y: -1447500032
+      - X: 950000000
+        Y: -1447500032
+      - X: 950000000
+        Y: -1446875008
+      - X: 947500032
+        Y: -1445624960
+      - X: 940000000
+        Y: -1445624960
+      - X: 940000000
+        Y: -1450000000
+      - X: 939374976
+        Y: -1450000000
+      - X: 939374976
+        Y: -1445624960
+      - X: 930625024
+        Y: -1445624960
+      - X: 930000000
+        Y: -1446249984
+      - X: 930000000
+        Y: -1446875008
+      - X: 927500032
+        Y: -1445624960
+      - X: 920000000
+        Y: -1445624960
+      - X: 920000000
+        Y: -1450000000
+      - X: 919374976
+        Y: -1450000000
+      - X: 919374976
+        Y: -1445624960
+      - X: 910625024
+        Y: -1445624960
+      - X: 910000000
+        Y: -1446249984
+      - X: 910000000
+        Y: -1447500032
+      - X: 900000000
+        Y: -1447500032
+      - X: 900000000
+        Y: -1446875008
+      - X: 897500032
+        Y: -1445624960
+      - X: 890000000
+        Y: -1445624960
+      - X: 890000000
+        Y: -1450000000
+      - X: 889374976
+        Y: -1450000000
+      - X: 889374976
+        Y: -1445624960
+      - X: 880625024
+        Y: -1445624960
+      - X: 880000000
+        Y: -1446249984
+      - X: 880000000
+        Y: -1446875008
+      - X: 877500032
+        Y: -1445624960
+      - X: 870000000
+        Y: -1445624960
+      - X: 870000000
+        Y: -1450000000
+      - X: 869374976
+        Y: -1450000000
+      - X: 869374976
+        Y: -1445624960
+      - X: 860625024
+        Y: -1445624960
+      - X: 860000000
+        Y: -1446249984
+      - X: 860000000
+        Y: -1447500032
+      - X: 850000000
+        Y: -1447500032
+      - X: 850000000
+        Y: -1446875008
+      - X: 847500032
+        Y: -1445624960
+      - X: 840000000
+        Y: -1445624960
+      - X: 840000000
+        Y: -1450000000
+      - X: 839374976
+        Y: -1450000000
+      - X: 839374976
+        Y: -1445624960
+      - X: 830625024
+        Y: -1445624960
+      - X: 830000000
+        Y: -1446249984
+      - X: 830000000
+        Y: -1446875008
+      - X: 827500032
+        Y: -1445624960
+      - X: 820000000
+        Y: -1445624960
+      - X: 820000000
+        Y: -1450000000
+      - X: 819374976
+        Y: -1450000000
+      - X: 819374976
+        Y: -1445624960
+      - X: 810625024
+        Y: -1445624960
+      - X: 810000000
+        Y: -1446249984
+      - X: 810000000
+        Y: -1447500032
+      - X: 800000000
+        Y: -1447500032
+      - X: 800000000
+        Y: -1446875008
+      - X: 797500032
+        Y: -1445624960
+      - X: 790000000
+        Y: -1445624960
+      - X: 790000000
+        Y: -1450000000
+      - X: 789374976
+        Y: -1450000000
+      - X: 789374976
+        Y: -1445624960
+      - X: 780625024
+        Y: -1445624960
+      - X: 780000000
+        Y: -1446249984
+      - X: 780000000
+        Y: -1446875008
+      - X: 777500032
+        Y: -1445624960
+      - X: 770000000
+        Y: -1445624960
+      - X: 770000000
+        Y: -1450000000
+      - X: 769374976
+        Y: -1450000000
+      - X: 769374976
+        Y: -1445624960
+      - X: 760625024
+        Y: -1445624960
+      - X: 760000000
+        Y: -1446249984
+      - X: 760000000
+        Y: -1447500032
+      - X: 750000000
+        Y: -1447500032
+      - X: 750000000
+        Y: -1446875008
+      - X: 747500032
+        Y: -1445624960
+      - X: 740000000
+        Y: -1445624960
+      - X: 740000000
+        Y: -1450000000
+      - X: 739374976
+        Y: -1450000000
+      - X: 739374976
+        Y: -1445624960
+      - X: 730625024
+        Y: -1445624960
+      - X: 730000000
+        Y: -1446249984
+      - X: 730000000
+        Y: -1446875008
+      - X: 727500032
+        Y: -1445624960
+      - X: 720000000
+        Y: -1445624960
+      - X: 720000000
+        Y: -1450000000
+      - X: 719374976
+        Y: -1450000000
+      - X: 719374976
+        Y: -1445624960
+      - X: 710625024
+        Y: -1445624960
+      - X: 710000000
+        Y: -1446249984
+      - X: 710000000
+        Y: -1447500032
+      - X: 700000000
+        Y: -1447500032
+      - X: 700000000
+        Y: -1446875008
+      - X: 697500032
+        Y: -1445624960
+      - X: 690000000
+        Y: -1445624960
+      - X: 690000000
+        Y: -1450000000
+      - X: 689374976
+        Y: -1450000000
+      - X: 689374976
+        Y: -1445624960
+      - X: 680625024
+        Y: -1445624960
+      - X: 680000000
+        Y: -1446249984
+      - X: 680000000
+        Y: -1446875008
+      - X: 677500032
+        Y: -1445624960
+      - X: 670000000
+        Y: -1445624960
+      - X: 670000000
+        Y: -1450000000
+      - X: 669374976
+        Y: -1450000000
+      - X: 669374976
+        Y: -1445624960
+      - X: 660625024
+        Y: -1445624960
+      - X: 660000000
+        Y: -1446249984
+      - X: 660000000
+        Y: -1447500032
+      - X: 650000000
+        Y: -1447500032
+      - X: 650000000
+        Y: -1446875008
+      - X: 647500032
+        Y: -1445624960
+      - X: 640000000
+        Y: -1445624960
+      - X: 640000000
+        Y: -1450000000
+      - X: 639374976
+        Y: -1450000000
+      - X: 639374976
+        Y: -1445624960
+      - X: 630625024
+        Y: -1445624960
+      - X: 630000000
+        Y: -1446249984
+      - X: 630000000
+        Y: -1446875008
+      - X: 627500032
+        Y: -1445624960
+      - X: 620000000
+        Y: -1445624960
+      - X: 620000000
+        Y: -1450000000
+      - X: 619374976
+        Y: -1450000000
+      - X: 619374976
+        Y: -1445624960
+      - X: 610625024
+        Y: -1445624960
+      - X: 610000000
+        Y: -1446249984
+      - X: 610000000
+        Y: -1447500032
+      - X: 600000000
+        Y: -1447500032
+      - X: 600000000
+        Y: -1446875008
+      - X: 597500032
+        Y: -1445624960
+      - X: 590000000
+        Y: -1445624960
+      - X: 590000000
+        Y: -1450000000
+      - X: 589374976
+        Y: -1450000000
+      - X: 589374976
+        Y: -1445624960
+      - X: 580625024
+        Y: -1445624960
+      - X: 580000000
+        Y: -1446249984
+      - X: 580000000
+        Y: -1446875008
+      - X: 577500032
+        Y: -1445624960
+      - X: 570000000
+        Y: -1445624960
+      - X: 570000000
+        Y: -1450000000
+      - X: 569374976
+        Y: -1450000000
+      - X: 569374976
+        Y: -1445624960
+      - X: 560625024
+        Y: -1445624960
+      - X: 560000000
+        Y: -1446249984
+      - X: 560000000
+        Y: -1447500032
+      - X: 550000000
+        Y: -1447500032
+      - X: 550000000
+        Y: -1446875008
+      - X: 547500032
+        Y: -1445624960
+      - X: 540000000
+        Y: -1445624960
+      - X: 540000000
+        Y: -1450000000
+      - X: 539374976
+        Y: -1450000000
+      - X: 539374976
+        Y: -1445624960
+      - X: 530624992
+        Y: -1445624960
+      - X: 530000000
+        Y: -1446249984
+      - X: 530000000
+        Y: -1446875008
+      - X: 527500000
+        Y: -1445624960
+      - X: 520000000
+        Y: -1445624960
+      - X: 520000000
+        Y: -1450000000
+      - X: 519375008
+        Y: -1450000000
+      - X: 519375008
+        Y: -1445624960
+      - X: 510624992
+        Y: -1445624960
+      - X: 510000000
+        Y: -1446249984
+      - X: 510000000
+        Y: -1447500032
+      - X: 500000000
+        Y: -1447500032
+      - X: 500000000
+        Y: -1446875008
+      - X: 497500000
+        Y: -1445624960
+      - X: 490000000
+        Y: -1445624960
+      - X: 490000000
+        Y: -1450000000
+      - X: 489375008
+        Y: -1450000000
+      - X: 489375008
+        Y: -1445624960
+      - X: 480624992
+        Y: -1445624960
+      - X: 480000000
+        Y: -1446249984
+      - X: 480000000
+        Y: -1446875008
+      - X: 477500000
+        Y: -1445624960
+      - X: 470000000
+        Y: -1445624960
+      - X: 470000000
+        Y: -1450000000
+      - X: 469375008
+        Y: -1450000000
+      - X: 469375008
+        Y: -1445624960
+      - X: 460624992
+        Y: -1445624960
+      - X: 460000000
+        Y: -1446249984
+      - X: 460000000
+        Y: -1447500032
+      - X: 450000000
+        Y: -1447500032
+      - X: 450000000
+        Y: -1446875008
+      - X: 447500000
+        Y: -1445624960
+      - X: 440000000
+        Y: -1445624960
+      - X: 440000000
+        Y: -1450000000
+      - X: 439375008
+        Y: -1450000000
+      - X: 439375008
+        Y: -1445624960
+      - X: 430624992
+        Y: -1445624960
+      - X: 430000000
+        Y: -1446249984
+      - X: 430000000
+        Y: -1446875008
+      - X: 427500000
+        Y: -1445624960
+      - X: 420000000
+        Y: -1445624960
+      - X: 420000000
+        Y: -1450000000
+      - X: 419375008
+        Y: -1450000000
+      - X: 419375008
+        Y: -1445624960
+      - X: 410624992
+        Y: -1445624960
+      - X: 410000000
+        Y: -1446249984
+      - X: 410000000
+        Y: -1447500032
+      - X: 397500000
+        Y: -1447500032
+      - X: 396249984
+        Y: -1448749952
+      - X: 396249984
+        Y: -1450000000
+      - X: 392500000
+        Y: -1458125056
+      - X: 392500000
+        Y: -1460000000
+      - X: 396249984
+        Y: -1460000000
+      - X: 392500000
+        Y: -1468125056
+      - X: 392500000
+        Y: -1470000000
+      - X: 391875008
+        Y: -1470000000
+      - X: 390000000
+        Y: -1472499968
+      - X: 390000000
+        Y: -1496875008
+      - X: 391249984
+        Y: -1499374976
+      - X: 2109374976
+        Y: -1499374976
+    - - X: 120000000
+        Y: -1278125056
+      - X: 120000000
+        Y: -1277500032
+      - X: 121250000
+        Y: -1277500032
+      - X: 122500000
+        Y: -1276875008
+      - X: 130000000
+        Y: -1275624960
+      - X: 130000000
+        Y: -1278125056
+      - X: 131875000
+        Y: -1280000000
+      - X: 140000000
+        Y: -1280000000
+      - X: 140000000
+        Y: -1260000000
+      - X: 139375008
+        Y: -1260000000
+      - X: 139375008
+        Y: -1250000000
+      - X: 140000000
+        Y: -1244999936
+      - X: 140000000
+        Y: -1220625024
+      - X: 137500000
+        Y: -1220000000
+      - X: 122500000
+        Y: -1220000000
+      - X: 122500000
+        Y: -1214375040
+      - X: 121250000
+        Y: -1213124992
+      - X: 120000000
+        Y: -1213124992
+      - X: 120000000
+        Y: -1210000000
+      - X: 110625000
+        Y: -1210000000
+      - X: 110625000
+        Y: -1280000000
+      - X: 118750000
+        Y: -1280000000
   m_CompositePaths:
     m_Paths:
     - - {x: 174.99997, y: -17}
