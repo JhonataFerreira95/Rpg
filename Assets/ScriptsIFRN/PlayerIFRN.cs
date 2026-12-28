@@ -23,7 +23,7 @@ public class PlayerIFRN : MonoBehaviour
 
     private void Update()
     {
-        _direction = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+        OnInput();
         OnRun();
     }
 
@@ -33,6 +33,11 @@ public class PlayerIFRN : MonoBehaviour
     }
 
     # region Movement
+
+    void OnInput()
+    {
+        _direction = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
+    }
 
     void OnMove()
     {
