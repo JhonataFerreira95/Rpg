@@ -4,8 +4,10 @@ using UnityEngine;
 
 public class PlayerIFRN : MonoBehaviour
 {
-    public float speed;
+    [SerializeField] private float speed;
+    [SerializeField] private float runSpeed;
 
+    private float initialSpeed;
     private Rigidbody2D rig;
     private Vector2 _direction;
 
