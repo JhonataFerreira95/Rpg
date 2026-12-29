@@ -1751766,7 +1751766,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1413258982
 Transform:
   m_ObjectHideFlags: 0
@@ -1753556,6 +1753556,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 8
+  runSpeed: 16
 --- !u!95 &1772751843
 Animator:
   serializedVersion: 5
@@ -2452837,7 +2452838,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 94
-      m_TileSpriteIndex: 94
+      m_TileSpriteIndex: 148
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -2453077,7 +2453078,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 129
-      m_TileSpriteIndex: 129
+      m_TileSpriteIndex: 130
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -2875536,8 +2875537,8 @@ Tilemap:
     m_Data: {fileID: 973978641, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 1
-    m_Data: {fileID: -174673367, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 35
     m_Data: {fileID: 195631782, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 0
@@ -2875606,10 +2875607,10 @@ Tilemap:
     m_Data: {fileID: -447547495, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 3
     m_Data: {fileID: -312185377, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
-  - m_RefCount: 1
-    m_Data: {fileID: -1375458880, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 0
     m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: -1375458880, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 3
     m_Data: {fileID: -742793938, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 3
@@ -2875644,8 +2875645,8 @@ Tilemap:
     m_Data: {fileID: 805641474, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: -1827526984, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: -174673367, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: -2125006967, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
   - m_RefCount: 2
