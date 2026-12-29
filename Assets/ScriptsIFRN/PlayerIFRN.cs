@@ -20,6 +20,7 @@ public class PlayerIFRN : MonoBehaviour
     void Start()
     {
         rig = GetComponent<Rigidbody2D>();
+        initialSpeed = speed;
     }
 
 
