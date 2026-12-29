@@ -49,7 +49,15 @@ public class PlayerIFRN : MonoBehaviour
 
     void OnRun()
     {
-        
+        if (Input.GetKeyDown(KeyCode.LeftShift))
+        {
+            speed = runSpeed;
+        }
+
+        if (Input.GetKeyUp(KeyCode.LeftShift))
+        {
+            speed = initialSpeed;
+        }
     }
 
     #endregion
