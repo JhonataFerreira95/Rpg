@@ -15,12 +15,24 @@ SpriteAtlas:
       compressionQuality: 50
       maxTextureSize: 2048
       textureCompression: 0
-      filterMode: 1
+      filterMode: 0
       generateMipMaps: 0
       readable: 0
       crunchedCompression: 0
       sRGB: 1
-    platformSettings: []
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 0
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
     packingSettings:
       serializedVersion: 2
       padding: 4
@@ -31,7 +43,14 @@ SpriteAtlas:
       enableAlphaDilation: 0
     secondaryTextureSettings: {}
     variantMultiplier: 1
-    packables: []
+    packables:
+    - {fileID: 2800000, guid: 4640c341023de93419d960f497e6d322, type: 3}
+    - {fileID: 2800000, guid: 18a4be023e224b14397912597db8af84, type: 3}
+    - {fileID: 2800000, guid: a51aeaab6a6020645bbfd9dd479546a3, type: 3}
+    - {fileID: 2800000, guid: 774974212c04f9249bc87f72bd6ee327, type: 3}
+    - {fileID: 2800000, guid: 9da148afebd1a234ba6442b46f113924, type: 3}
+    - {fileID: 2800000, guid: e7124a49c32b2164d928931502718ed8, type: 3}
+    - {fileID: 2800000, guid: 2db747728816e184c8b4899c2b093be6, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
