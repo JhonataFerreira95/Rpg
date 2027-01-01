@@ -51,6 +51,11 @@ SpriteAtlas:
     - {fileID: 2800000, guid: 9da148afebd1a234ba6442b46f113924, type: 3}
     - {fileID: 2800000, guid: e7124a49c32b2164d928931502718ed8, type: 3}
     - {fileID: 2800000, guid: 2db747728816e184c8b4899c2b093be6, type: 3}
+    - {fileID: 2800000, guid: ab497a0944c304e41b5cee513fa97752, type: 3}
+    - {fileID: 2800000, guid: 44f535f6afc3bd54d941c90b856707f5, type: 3}
+    - {fileID: 2800000, guid: 67ac90e1f1755e34898d5dc666efab18, type: 3}
+    - {fileID: 2800000, guid: c306b0ad4bbd2d740a999e52ff00c8ce, type: 3}
+    - {fileID: 2800000, guid: f8ebaa930ac2bc948a3ea2ebf578242c, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
