@@ -56,6 +56,18 @@ SpriteAtlas:
     - {fileID: 2800000, guid: 67ac90e1f1755e34898d5dc666efab18, type: 3}
     - {fileID: 2800000, guid: c306b0ad4bbd2d740a999e52ff00c8ce, type: 3}
     - {fileID: 2800000, guid: f8ebaa930ac2bc948a3ea2ebf578242c, type: 3}
+    - {fileID: 2800000, guid: 3e9e28819b6a8794bb0876f9046e36c1, type: 3}
+    - {fileID: 2800000, guid: f5be56b9ef9f27242872c77a6fdc5838, type: 3}
+    - {fileID: 2800000, guid: b1e21fe8c344aaa4bac98c78e9fb8d81, type: 3}
+    - {fileID: 2800000, guid: ee9e928934606cd4d8a3ccbdc214b1b3, type: 3}
+    - {fileID: 2800000, guid: a090e8fb479f2074888d0e6c081addf7, type: 3}
+    - {fileID: 2800000, guid: 7bb1cf9431c0c044a821782b9f5d2975, type: 3}
+    - {fileID: 2800000, guid: e46ac2b8a18514c4297273728efce2c0, type: 3}
+    - {fileID: 2800000, guid: 631c97ca15df128448b3de8d1e3ecd9f, type: 3}
+    - {fileID: 2800000, guid: 42c15df66e16733459b5527aa254b8ca, type: 3}
+    - {fileID: 2800000, guid: 9f7e8f5563ef5c44caf8c264ecc76cda, type: 3}
+    - {fileID: 2800000, guid: 6e36b2df5f22f1444967b70635acd2d0, type: 3}
+    - {fileID: 2800000, guid: b8932e65441c25d4992fcdfac95999f3, type: 3}
     bindAsDefault: 1
     isAtlasV2: 0
     cachedData: {fileID: 0}
